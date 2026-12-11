@@ -1,0 +1,4979 @@
+[
+  [
+    "Müzik teorisinde 'Triton' (artık dörtlü veya eksik beşli) aralığının oktav içindeki yarım ton sayısı kaçtır?",
+    "6 yarım ton",
+    [
+      "5 yarım ton",
+      "7 yarım ton",
+      "4 yarım ton"
+    ]
+  ],
+  [
+    "Hücrede protein sentezinin gerçekleştiği temel yapı hangisidir?",
+    "Ribozom",
+    [
+      "Koful",
+      "Sentrozom",
+      "Kloroplast"
+    ]
+  ],
+  [
+    "Açık belge veya dosyayı kaydetmek için yaygın kullanılan klavye kısayolu hangisidir?",
+    "Ctrl + S",
+    [
+      "Ctrl + O",
+      "Ctrl + N",
+      "Ctrl + W"
+    ]
+  ],
+  [
+    "Antik Yunan'da 'polis' adı verilen kavram temel olarak neyi ifade eder?",
+    "Bağımsız şehir devleti",
+    [
+      "Büyük imparatorluk",
+      "Deniz feneri",
+      "Askeri rütbe"
+    ]
+  ],
+  [
+    "Dünyada hiçbir ülkeye ait olmayan ancak Antarktika Antlaşması Sistemi kapsamında bilimsel araştırma amacıyla yönetilen kıtada hangi ülkenin kalıcı nüfusu yoktur?",
+    "Yerli kalıcı nüfus bulunmaz (yalnızca dönemsel araştırma personeli)",
+    [
+      "Norveç vatandaşları",
+      "Şili yerlileri",
+      "Arjantinliler"
+    ]
+  ],
+  [
+    "Yunanistan'ın geleneksel halk danslarından biri hangisidir?",
+    "Sirtaki",
+    [
+      "Tango",
+      "Samba",
+      "Polka"
+    ]
+  ],
+  [
+    "Bir web uygulamasında kullanıcı oturumunun süresini ve doğrulamasını güvenli biçimde taşımak için kullanılan yapı taşlarından biri nedir?",
+    "Oturum belirteci / Token (ör. JWT)",
+    [
+      "HDMI kablosu",
+      "Termal macun",
+      "Optik sensör"
+    ]
+  ],
+  [
+    "Boyun bölgesinde yer alan ve metabolizma hızını düzenleyen hormonlarla ilişkilendirilen bez hangisidir?",
+    "Tiroid bezi",
+    [
+      "Pankreas",
+      "Timüs",
+      "Epifiz"
+    ]
+  ],
+  [
+    "Açık kaynaklı Unix benzeri işletim sistemlerinin en yaygın çekirdeği hangisidir?",
+    "Linux",
+    [
+      "DOS",
+      "Symbian",
+      "MS-DOS"
+    ]
+  ],
+  [
+    "Bir sınıftaki 25 öğrencinin 15'i kız ise sınıftaki erkek öğrencilerin oranı tüm sınıfa göre nedir?",
+    "2/5",
+    [
+      "3/5",
+      "2/3",
+      "3/2"
+    ]
+  ],
+  [
+    "Basketbolda yay çizgisinin dışından atılan ve isabet eden şut kaç sayı değerindedir?",
+    "3 sayı",
+    [
+      "1 sayı",
+      "2 sayı",
+      "5 sayı"
+    ]
+  ],
+  [
+    "Render gibi platformlarda web sunucusunun nasıl başlatılacağını belirtmek için kullanılan dosya hangisidir?",
+    "Procfile",
+    [
+      "manifest.json",
+      "favicon.ico",
+      "sorular.json"
+    ]
+  ],
+  [
+    "Tiyatro veya sinema salonlarında izleyicilerin dinlenme ve bekleme alanı olarak kullanılan giriş/hol bölümüne ne ad verilir?",
+    "Fuaye",
+    [
+      "Kulis",
+      "Sahne",
+      "Işık masası"
+    ]
+  ],
+  [
+    "Bir küpün bir ayrıtının uzunluğu 5 cm ise yüzey alanı kaç cm²'dir?",
+    "150 cm²",
+    [
+      "125 cm²",
+      "100 cm²",
+      "75 cm²"
+    ]
+  ],
+  [
+    "Okyanuslarda yaşayan ve en büyük omurgasız grubunda yer alan, mürekkep fırlatabilme yeteneğiyle bilinen deniz canlıları hangileridir?",
+    "Mürekkep balıkları / Ahtapotlar (Kafadanbacaklılar)",
+    [
+      "Denizyıldızları",
+      "Denizanası",
+      "Mercanlar"
+    ]
+  ],
+  [
+    "Günlük hayatta yiyeceklerin bozulmasını geciktirmek amacıyla soğuk ortamda saklamanın temel amacı nedir?",
+    "Mikroorganizma çoğalmasını ve bozunma tepkimelerini yavaşlatmak",
+    [
+      "Yiyeceklerin kütlesini artırmak",
+      "Vitaminleri yok etmek",
+      "Rengini koyulaştırmak"
+    ]
+  ],
+  [
+    "Antik Roma'da gladyatör dövüşlerinin yapıldığı ünlü amfitiyatro hangisidir?",
+    "Kolezyum",
+    [
+      "Partenon",
+      "Akropolis",
+      "Stonehenge"
+    ]
+  ],
+  [
+    "Akıllı saat ve bilekliklerde kalp atış hızı veya kandaki oksijen tahmini için sıkça kullanılan optik ölçüm yöntemi hangisidir?",
+    "PPG (Fotopletismografi)",
+    [
+      "HDMI",
+      "SMTP",
+      "FTP"
+    ]
+  ],
+  [
+    "Bir cismin hareket durumundaki değişime karşı gösterdiği dirence ne denir?",
+    "Eylemsizlik",
+    [
+      "İletkenlik",
+      "Esneklik",
+      "Kırılma"
+    ]
+  ],
+  [
+    "Aralarında asal iki sayının EBOB'u kaçtır?",
+    "1",
+    [
+      "0",
+      "Sayıların çarpımı",
+      "Küçük sayı"
+    ]
+  ],
+  [
+    "İşletim sistemlerinde aynı anda birden fazla işlemin yürütülmesini yöneten temel çekirdek mekanizması hangisidir?",
+    "Süreç (Process) zamanlama",
+    [
+      "Dosya sıkıştırma",
+      "Piksel işleme",
+      "Ses karıştırma"
+    ]
+  ],
+  [
+    "Latince 'lex posterior derogat legi priori' hukuk ilkesi neyi ifade eder?",
+    "Sonraki kanun önceki kanunu yürürlükten kaldırır / öncelikli sayılır",
+    [
+      "Ceza kanunları geriye yürür",
+      "Hakim kendi takdirini kullanamaz",
+      "İspat yükü davacıya ait değildir"
+    ]
+  ],
+  [
+    "Baskı ve matbaacılıkta yaygın kullanılan dörtlü mürekkep renk modeli hangisidir?",
+    "CMYK",
+    [
+      "RGB",
+      "HEX",
+      "MP3"
+    ]
+  ],
+  [
+    "Doğal dil işlemede modelin bağlam içindeki sözcükler arasındaki ilişkilere ağırlık vermesini sağlayan mekanizma hangisidir?",
+    "Dikkat mekanizması (Attention)",
+    [
+      "Kablo bağlantısı",
+      "Ekran kartı",
+      "Yazıcı sürücüsü"
+    ]
+  ],
+  [
+    "Dünya yer kabuğundaki doğal ısı enerjisinden yararlanan enerji türü hangisidir?",
+    "Jeotermal enerji",
+    [
+      "Rüzgar enerjisi",
+      "Dalga enerjisi",
+      "Güneş enerjisi"
+    ]
+  ],
+  [
+    "Ekvator çizgisine yakın konumuyla yıl boyunca gün uzunluklarının birbirine oldukça yakın olduğu bölgelerde güneş ışınları nasıl gelir?",
+    "Yıl içinde yüksek açılarla gelir",
+    [
+      "Hiçbir zaman dik veya eğik gelmez",
+      "Yalnızca gece gelir",
+      "Kutuplardakinden daha yatay gelir"
+    ]
+  ],
+  [
+    "Aritmetik dizisinde ilk terimi 7 ve ortak farkı 4 olan dizinin 6. terimi kaçtır?",
+    "27",
+    [
+      "23",
+      "31",
+      "25"
+    ]
+  ],
+  [
+    "Bir ağ paketinin hedef adrese ulaşana kadar geçebileceği en fazla ağ atlama sayısını sınırlayan alan nedir?",
+    "TTL (Time To Live)",
+    [
+      "DPI",
+      "FPS",
+      "ISO"
+    ]
+  ],
+  [
+    "Uluslararası havacılıkta bir uçağın yüksekliğini (irtifasını) ölçmek için kullanılan kokpit aleti hangisidir?",
+    "Altimetre",
+    [
+      "Barometre",
+      "Higrometre",
+      "Kronometre"
+    ]
+  ],
+  [
+    "Ardışık üç tek tam sayının toplamı 81 ise bu sayıların en büyüğü kaçtır?",
+    "29",
+    [
+      "27",
+      "25",
+      "31"
+    ]
+  ],
+  [
+    "Bir dosyadaki verilerin daha az yer kaplaması için gereksiz veya tekrarlı desenlerin sıkıştırılması işlemine ne ad verilir?",
+    "Veri sıkıştırma (Compression)",
+    [
+      "Ekran döndürme",
+      "Ses kısma",
+      "Klasör taşıma"
+    ]
+  ],
+  [
+    "Sürtünmesiz yatay düzlemde sabit hızla giden bir cisme net kuvvet etki etmiyorsa hareketi nasıl sürer?",
+    "Sabit hızla doğrusal devam eder",
+    [
+      "Kendi kendine durur",
+      "Dairesel yörüngeye girer",
+      "Geri döner"
+    ]
+  ],
+  [
+    "Dünyada en uzun kıyı şeridine sahip ülke genellikle hangisi olarak kabul edilir?",
+    "Kanada",
+    [
+      "Mısır",
+      "Çad",
+      "Bolivya"
+    ]
+  ],
+  [
+    "Mobil veya web arayüzlerinde buton, metin ve görsellerin hizalanması, boşlukları ve okunabilirliği ile ilgilenen tasarım alanı hangisidir?",
+    "UI (Kullanıcı Arayüzü) tasarımı",
+    [
+      "BIOS",
+      "Kernel",
+      "RAID"
+    ]
+  ],
+  [
+    "Bir sayının %25'i 45 ise bu sayının tamamı kaçtır?",
+    "180",
+    [
+      "135",
+      "160",
+      "225"
+    ]
+  ],
+  [
+    "İskandinav ülkeleri (İskandinavya) kavramı içinde klasik olarak hangi üç ülke yer alır?",
+    "Norveç, İsveç ve Danimarka",
+    [
+      "İspanya, Portekiz ve İtalya",
+      "Yunanistan, Bulgaristan ve Romanya",
+      "Polonya, Çekya ve Macaristan"
+    ]
+  ],
+  [
+    "Orta Çağ'da Avrupa'da toprak mülkiyeti, senyör-vassal ilişkileri ve koruma karşılığı hizmete dayanan toplumsal-siyasal düzen hangisidir?",
+    "Feodalite",
+    [
+      "Merkantilizm",
+      "Fizyokrasi",
+      "Liberalizm"
+    ]
+  ],
+  [
+    "Bir canlının tehlikeli veya zehirli başka bir türe görünüş ya da davranış olarak benzeyerek korunmasına ne ad verilir?",
+    "Mimikri (Taklit)",
+    [
+      "Kamufle olma",
+      "Kutup göçü",
+      "Ekolokasyon"
+    ]
+  ],
+  [
+    "Tiyatroda sahne arkasında oyuncuların giriş-çıkış yaptığı ve dekor/ekipmanların bulunduğu alana ne ad verilir?",
+    "Kulis",
+    [
+      "Fuaye",
+      "Loca",
+      "Balkon"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'He' simgesiyle gösterilen element hangisidir?",
+    "Helyum",
+    [
+      "Hidrojen",
+      "Cıva",
+      "Kurşun"
+    ]
+  ],
+  [
+    "1969 yılında Ay'a insan indiren NASA uzay programı hangisidir?",
+    "Apollo programı",
+    [
+      "Gemini programı",
+      "Mercury programı",
+      "Artemis I"
+    ]
+  ],
+  [
+    "Işığın farklı saydam ortamlardan geçerken doğrultu değiştirmesine ne ad verilir?",
+    "Kırılma",
+    [
+      "Yansıma",
+      "Kutuplaşma",
+      "Soğurulma"
+    ]
+  ],
+  [
+    "Akciğerlerde gaz alışverişinin gerçekleştiği mikroskobik hava keseciklerine ne ad verilir?",
+    "Alveol",
+    [
+      "Nefron",
+      "Nöron",
+      "Villüs"
+    ]
+  ],
+  [
+    "Denize kıyısı bulunmayan ve komşularının da denize kıyısı olmadığı ('çifte denize kıyısız') iki ülkeden biri hangisidir?",
+    "Özbekistan (veya Lihtenştayn)",
+    [
+      "İtalya",
+      "Norveç",
+      "Yunanistan"
+    ]
+  ],
+  [
+    "1215 yılında İngiltere'de kralın yetkilerini belirli sınırlar içine çeken ve anayasal gelişmelerde dönüm noktası sayılan belge hangisidir?",
+    "Magna Carta",
+    [
+      "Bill of Rights",
+      "Edict of Nantes",
+      "Augsburg Antlaşması"
+    ]
+  ],
+  [
+    "Astronomide bir yıldızın kütlesinin Güneş kütlesine oranını ifade etmek için kullanılan yaygın birim hangisidir?",
+    "Güneş kütlesi (M☉)",
+    [
+      "Işık yılı",
+      "Parsek",
+      "Astronomik birim (AU)"
+    ]
+  ],
+  [
+    "Güneş sistemindeki en büyük asteroit kuşağı hangi iki gezegenin yörüngeleri arasında yer alır?",
+    "Mars ve Jüpiter",
+    [
+      "Dünya ve Mars",
+      "Jüpiter ve Satürn",
+      "Merkür ve Venüs"
+    ]
+  ],
+  [
+    "1 Temmuz 1926 tarihinde yürürlüğe giren ve Türk karasularında ve limanlarında yük/yolcu taşıma hakkını Türk gemilerine ve vatandaşlarına tanıyan kanun hangisidir?",
+    "Kabotaj Kanunu",
+    [
+      "Soyadı Kanunu",
+      "Tekalif-i Milliye",
+      "Hukuk Muhakemeleri Kanunu"
+    ]
+  ],
+  [
+    "İngiltere'de standart elektrik priz voltajı ve fiş yapısı kıta Avrupasından farklılık gösterir; Birleşik Krallık'ta yaygın kullanılan priz tipi hangisidir?",
+    "Tip G (üç dikdörtgen uçlu)",
+    [
+      "Tip A",
+      "Tip B",
+      "Tip E"
+    ]
+  ],
+  [
+    "14. yüzyılda İtalya'da başlayıp Avrupa'ya yayılan ve antik klasik kültürün yeniden keşfi, sanat ve bilimdeki canlanmayı ifade eden dönem hangisidir?",
+    "Rönesans",
+    [
+      "Reform",
+      "Aydınlanma",
+      "Sanayi Devrimi"
+    ]
+  ],
+  [
+    "Gıdalarda nem oranını düşürerek mikroorganizmaların üremesini zorlaştıran geleneksel koruma yöntemlerinden biri hangisidir?",
+    "Kurutma",
+    [
+      "Çalkalama",
+      "Boyama",
+      "Yıkama"
+    ]
+  ],
+  [
+    "1949 yılında Kuzey Amerika ve Batı Avrupa ülkeleri arasında kurulan kolektif savunma ittifakı hangisidir?",
+    "NATO",
+    [
+      "Varşova Paktı",
+      "SEATO",
+      "CENTO"
+    ]
+  ],
+  [
+    "Barok dönemin 'Dört Mevsim' keman konçertolarıyla bilinen bestecisi kimdir?",
+    "Antonio Vivaldi",
+    [
+      "Franz Schubert",
+      "Pyotr Ilyich Tchaikovsky",
+      "Claude Debussy"
+    ]
+  ],
+  [
+    "Bir maddenin birim hacminin kütlesine ne ad verilir?",
+    "Özkütle (Yoğunluk)",
+    [
+      "Basınç",
+      "Ağırlık",
+      "İvme"
+    ]
+  ],
+  [
+    "Güneş ışığının Dünya'ya ulaşması ortalama ne kadar sürer?",
+    "Yaklaşık 8 dakika",
+    [
+      "Yaklaşık 8 saniye",
+      "Yaklaşık 8 saat",
+      "Yaklaşık 8 gün"
+    ]
+  ],
+  [
+    "Mars'ın iki küçük uydusunun adları nelerdir?",
+    "Phobos ve Deimos",
+    [
+      "Io ve Europa",
+      "Titan ve Rhea",
+      "Ariel ve Umbriel"
+    ]
+  ],
+  [
+    "İsviçre'nin resmi dilleri arasında yer almayan dil hangisidir?",
+    "İspanyolca",
+    [
+      "Almanca",
+      "Fransızca",
+      "İtalyanca"
+    ]
+  ],
+  [
+    "Dünya'nın Güneş ile Ay arasına girerek Ay'ın üzerine gölge düşürmesiyle oluşan olay hangisidir?",
+    "Ay tutulması",
+    [
+      "Güneş tutulması",
+      "Solstis",
+      "Tutulma dışı evre"
+    ]
+  ],
+  [
+    "Genel fiyat düzeyinin bir süre boyunca genel olarak düşmesi durumu nasıl adlandırılır?",
+    "Deflasyon",
+    [
+      "Enflasyon",
+      "Revalüasyon",
+      "Emisyon"
+    ]
+  ],
+  [
+    "1516 Mercidabık ve 1517 Ridaniye savaşları sonucunda Osmanlı hakimiyetine giren ve hilafetin Osmanlılara geçmesinde rol oynayan bölge hangisidir?",
+    "Mısır ve Memlük toprakları",
+    [
+      "Kırım Hanlığı",
+      "Eflak ve Boğdan",
+      "Macaristan"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'H' simgesiyle gösterilen element hangisidir?",
+    "Hidrojen",
+    [
+      "Helyum",
+      "Hafniyum",
+      "Holmiyum"
+    ]
+  ],
+  [
+    "Kunduzların akarsular üzerinde dal, çamur ve taşlarla yaptıkları yapıların temel işlevi nedir?",
+    "Su seviyesini yükselterek yuva ve korunaklı gölet oluşturmak",
+    [
+      "Kış uykusuna yatmak",
+      "Yumurtalarını saklamak",
+      "Avlarını dondurmak"
+    ]
+  ],
+  [
+    "Makine öğrenmesinde modelin etiketli eğitim verilerinden öğrenerek yeni girdiler için tahmin yaptığı yaklaşım hangisidir?",
+    "Denetimli öğrenme (Supervised learning)",
+    [
+      "Disk birleştirme",
+      "Dosya sıkıştırma",
+      "Ekran yakalama"
+    ]
+  ],
+  [
+    "Güneş sisteminde kendi ekseni etrafında neredeyse yan yatmış gibi (yaklaşık 98 derece eğimle) dönen gezegen hangisidir?",
+    "Uranüs",
+    [
+      "Neptün",
+      "Merkür",
+      "Venüs"
+    ]
+  ],
+  [
+    "Fotoğrafçılıkta objektiften giren ışık miktarını ayarlayan mekanizmaya ne ad verilir?",
+    "Diyafram",
+    [
+      "Vizör",
+      "Mercek kapağı",
+      "Tripod"
+    ]
+  ],
+  [
+    "Yüzeyinin altında sıvı okyanus barındırdığı düşünülen Jüpiter uydusu hangisidir?",
+    "Europa",
+    [
+      "Titan",
+      "Phobos",
+      "Deimos"
+    ]
+  ],
+  [
+    "Yazılımın dış davranışını değiştirmeden iç kod yapısını daha okunabilir ve bakımı kolay hale getirme işlemine ne denir?",
+    "Refactoring (Kod iyileştirme)",
+    [
+      "Formatlama",
+      "İndirme",
+      "Kapatma"
+    ]
+  ],
+  [
+    "Sıvı ve gazlarda ısınan kısmın yükselip soğuyan kısmın alçalmasıyla oluşan ısı aktarım şekli nedir?",
+    "Konveksiyon (Taşınım)",
+    [
+      "İletim",
+      "Süblimleşme",
+      "Erimedir"
+    ]
+  ],
+  [
+    "Arjantin ve Uruguay kültürleriyle sıkça anılan, bandoneon eşliğindeki dans türü hangisidir?",
+    "Tango",
+    [
+      "Waltz",
+      "Samba",
+      "Haka"
+    ]
+  ],
+  [
+    "Bir web sunucusunu veya ağı aşırı trafik/istekle boğarak hizmet dışı bırakmayı amaçlayan saldırı türü hangisidir?",
+    "DDoS",
+    [
+      "SEO",
+      "CSS",
+      "API"
+    ]
+  ],
+  [
+    "Akıllı telefonlarda veya bilgisayarlarda cihaz konumunu belirlemek için uydu sinyallerinin yanı sıra Wi-Fi ve baz istasyonu verilerini de kullanabilen sistem nedir?",
+    "A-GPS / hibrit konumlandırma",
+    [
+      "SATA",
+      "VGA",
+      "MIDI"
+    ]
+  ],
+  [
+    "Tarihsel dilbilimde (komparatif filoloji) İngilizce 'father', Latince 'pater' ve Sanskritçe 'pitṛ' sözcüklerindeki başlangıçtaki /p/ -> /f/ değişimini açıklayan kural hangisidir?",
+    "Grimm Yasası",
+    [
+      "Zipf Yasası",
+      "Benford Yasası",
+      "Moore Yasası"
+    ]
+  ],
+  [
+    "Asit ve bazın tepkimeye girerek tuz ve su oluşturmasına ne ad verilir?",
+    "Nötrleşme tepkimesi",
+    [
+      "Süblimleşme",
+      "Buharlaşma",
+      "Kırılma"
+    ]
+  ],
+  [
+    "Dünya'nın ilk yapay uydusu olan ve 1957'de fırlatılan uydu hangisidir?",
+    "Sputnik 1",
+    [
+      "Hubble",
+      "James Webb",
+      "Curiosity"
+    ]
+  ],
+  [
+    "Taban yarıçapı 3 cm ve yüksekliği 10 cm olan bir dik silindirin hacmi kaç cm³'tür (π alınız)?",
+    "90π cm³",
+    [
+      "30π cm³",
+      "60π cm³",
+      "300π cm³"
+    ]
+  ],
+  [
+    "Yumurta bırakan az sayıdaki memeliden biri olan ve gagalı memeliler grubunda yer alan canlı hangisidir?",
+    "Ornitorenk",
+    [
+      "Kunduz",
+      "Kirpi",
+      "Su samuru"
+    ]
+  ],
+  [
+    "Yapay zeka modellerinin eğitim verilerini gereğinden fazla ezberleyip yeni verilerde genelleme başarısının düşmesine ne ad verilir?",
+    "Overfitting (Aşırı öğrenme)",
+    [
+      "Underclock",
+      "Refactoring",
+      "Indexing"
+    ]
+  ],
+  [
+    "Kriptografide 'SHA-256' özet (hash) fonksiyonunun ürettiği çıktı kaç bittir?",
+    "256 bit",
+    [
+      "128 bit",
+      "512 bit",
+      "64 bit"
+    ]
+  ],
+  [
+    "Uçma yeteneği olmayan ancak çok hızlı koşabilen ve dünyanın en büyük yaşayan kuşu kabul edilen tür hangisidir?",
+    "Devekuşu",
+    [
+      "Kartal",
+      "Şahin",
+      "Pelikan"
+    ]
+  ],
+  [
+    "Dünyanın en küçük bağımsız ülkelerinden biri olan ve Vatikan'ın da bulunduğu şehir devleti hangisidir?",
+    "Vatikan",
+    [
+      "Kanada",
+      "Avustralya",
+      "Endonezya"
+    ]
+  ],
+  [
+    "Göktürk alfabesiyle yazılmış ve Türk dili ile tarihi açısından en önemli kaynaklardan biri olan yazıtlar hangisidir?",
+    "Orhun Yazıtları",
+    [
+      "Yenisey Yazıtları",
+      "Bugut Yazıtı",
+      "Karabalgasun Yazıtı"
+    ]
+  ],
+  [
+    "Kelebeklerin yaşam döngüsünde yumurta, larva (tırtıl) ve pupa (krizalit) evrelerinden ergin bireye dönüşüm sürecine ne ad verilir?",
+    "Başkalaşım (Metamorfoz)",
+    [
+      "Fotosentez",
+      "Ekolokasyon",
+      "Ototomi"
+    ]
+  ],
+  [
+    "Birçok kemikli balıkta bulunan ve balığın suda batmadan dengede kalmasına yardımcı olan organ hangisidir?",
+    "Hava kesesi (Yüzme kesesi)",
+    [
+      "Diyafram",
+      "Kabuk",
+      "Gaga"
+    ]
+  ],
+  [
+    "Kış aylarında soğuk ve besin azlığına karşı vücut sıcaklığını ve metabolizmasını düşürerek geçirilen duruma ne ad verilir?",
+    "Hibernasyon (Kış uykusu)",
+    [
+      "Estivasyon",
+      "Başkalaşım",
+      "Kuluçka"
+    ]
+  ],
+  [
+    "Elektrik direncinin birimi nedir?",
+    "Ohm (Ω)",
+    [
+      "Volt (V)",
+      "Amper (A)",
+      "Hertz (Hz)"
+    ]
+  ],
+  [
+    "Bir yılın artık yıl olarak kabul edilmesinde temel astronomik gerekçe nedir?",
+    "Dünya'nın Güneş etrafındaki bir tam dolanımının yaklaşık 365,25 gün sürmesi",
+    [
+      "Ay'ın evrelerinin değişmesi",
+      "Gündüzlerin uzaması",
+      "Kutupların kayması"
+    ]
+  ],
+  [
+    "Plüton 2006'da Uluslararası Astronomi Birliği tarafından hangi sınıfa alınmıştır?",
+    "Cüce gezegen",
+    [
+      "Gaz devi",
+      "Asteroit",
+      "Kuyruklu yıldız"
+    ]
+  ],
+  [
+    "1876 yılında ilan edilen ve Osmanlı Devleti'nin ilk anayasası sayılan metin hangisidir?",
+    "Kanun-ı Esasi",
+    [
+      "Sened-i İttifak",
+      "Tanzimat Fermanı",
+      "Islahat Fermanı"
+    ]
+  ],
+  [
+    "İleri ve geri yönde uçabilen, kanat çırpma hızı çok yüksek olan küçük kuş grubu hangisidir?",
+    "Sinek kuşları",
+    [
+      "Akbabalar",
+      "Devekuşları",
+      "Leylekler"
+    ]
+  ],
+  [
+    "İnsan parmak izine benzer benzersiz burun izi deseniyle tanınan Avustralya memelisi hangisidir?",
+    "Koala",
+    [
+      "Kanguru",
+      "Vombat",
+      "Ornitorenk"
+    ]
+  ],
+  [
+    "1718 yılında imzalanan ve Osmanlı tarihinde Lale Devri'nin başlangıcı kabul edilen antlaşma hangisidir?",
+    "Pasarofça Antlaşması",
+    [
+      "Küçük Kaynarca Antlaşması",
+      "Edirne Antlaşması",
+      "Ayastefanos Antlaşması"
+    ]
+  ],
+  [
+    "f(x) = 4x - 3 fonksiyonu için f(5) değeri kaçtır?",
+    "17",
+    [
+      "20",
+      "14",
+      "23"
+    ]
+  ],
+  [
+    "Kandaki alyuvarlarda bulunan ve oksijen taşınmasında görevli hemoglobin proteininin yapısında yer alan mineral hangisidir?",
+    "Demir",
+    [
+      "Bakır",
+      "Magnezyum",
+      "Kalsiyum"
+    ]
+  ],
+  [
+    "İnsanda sindirimin başladığı ilk yer neresidir?",
+    "Ağız",
+    [
+      "Mide",
+      "İnce bağırsak",
+      "Kalın bağırsak"
+    ]
+  ],
+  [
+    "Güneş'in yüzeyinde çevresine göre daha koyu ve nispeten daha serin görünen manyetik bölgelere ne denir?",
+    "Güneş lekesi",
+    [
+      "Kutup ışığı",
+      "Kuyruklu yıldız",
+      "Meteor"
+    ]
+  ],
+  [
+    "Veri alışverişinde insan tarafından okunabilir anahtar-değer yapısıyla yaygın kullanılan hafif veri biçimi hangisidir?",
+    "JSON",
+    [
+      "EXE",
+      "DLL",
+      "SYS"
+    ]
+  ],
+  [
+    "3x - 7 = 20 denkleminde x değeri kaçtır?",
+    "9",
+    [
+      "7",
+      "8",
+      "11"
+    ]
+  ],
+  [
+    "Yazılım geliştirmede farklı sistemlerin birbirleriyle standart kurallar üzerinden veri alışverişi yapmasını sağlayan arayüz nedir?",
+    "API",
+    [
+      "GPU",
+      "PSU",
+      "RAM"
+    ]
+  ],
+  [
+    "Güneş sistemindeki en büyük gezegen hangisidir?",
+    "Jüpiter",
+    [
+      "Satürn",
+      "Mars",
+      "Venüs"
+    ]
+  ],
+  [
+    "Renkli cam parçalarının kurşun veya metal çıtalarla birleştirilerek pencere gibi yüzeylerde kullanılması sanatı hangisidir?",
+    "Vitray",
+    [
+      "Minyatür",
+      "Fresk",
+      "Gravür"
+    ]
+  ],
+  [
+    "Bir bilgisayar sisteminde tüm bileşenlere düzenli doğru akım (DC) sağlayan donanım birimi hangisidir?",
+    "Güç kaynağı (PSU)",
+    [
+      "Anakart yongası",
+      "Ses kartı",
+      "Ağ kablosu"
+    ]
+  ],
+  [
+    "Denizlerde derinlik ölçümü yapmak için ses dalgalarından yararlanan sistem hangisidir?",
+    "Sonar",
+    [
+      "Radar",
+      "Lidar",
+      "GPS"
+    ]
+  ],
+  [
+    "Bir torbada 4 kırmızı, 5 mavi ve 3 sarı top vardır. Rastgele çekilen bir topun mavi olma olasılığı kaçtır?",
+    "5/12",
+    [
+      "1/3",
+      "4/12",
+      "1/2"
+    ]
+  ],
+  [
+    "Web üzerinden mevcut bir kaynaktaki veriyi okumak/getirmek için yaygın kullanılan HTTP metodu hangisidir?",
+    "GET",
+    [
+      "DELETE",
+      "PUT",
+      "PATCH"
+    ]
+  ],
+  [
+    "Ahtapotların genellikle kaç kalbi bulunur?",
+    "3 kalp",
+    [
+      "1 kalp",
+      "2 kalp",
+      "4 kalp"
+    ]
+  ],
+  [
+    "Felsefede 'tabula rasa' (boş levha) kavramıyla zihnin doğuştan hazır fikirler taşımadığını, bilginin deneyimle oluştuğunu savunan yaklaşımla en çok ilişkilendirilen filozof kimdir?",
+    "John Locke",
+    [
+      "René Descartes",
+      "Baruch Spinoza",
+      "Gottfried Wilhelm Leibniz"
+    ]
+  ],
+  [
+    "Güneş sistemimizde kendi ekseni etrafında diğer gezegenlerin çoğuna ters yönde dönen gezegen hangisidir?",
+    "Uranüs",
+    [
+      "Mars",
+      "Jüpiter",
+      "Neptün"
+    ]
+  ],
+  [
+    "1826 yılında II. Mahmud tarafından Yeniçeri Ocağı'nın kaldırılması olayı Osmanlı tarihinde nasıl adlandırılır?",
+    "Vaka-i Hayriye",
+    [
+      "Kuleli Vakası",
+      "31 Mart Vakası",
+      "Babıali Baskını"
+    ]
+  ],
+  [
+    "Sahte bir web sitesi veya e-posta aracılığıyla kullanıcıların kimlik ya da hesap bilgilerini ele geçirmeye yönelik saldırı türüne ne ad verilir?",
+    "Phishing (Oltalama)",
+    [
+      "Defrag",
+      "Ping",
+      "Cache"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'Zn' simgesiyle gösterilen element hangisidir?",
+    "Çinko",
+    [
+      "Zirkonyum",
+      "Gümüş",
+      "Altın"
+    ]
+  ],
+  [
+    "İşlemci veya ekran kartının fabrika çıkış saat hızının üzerinde çalıştırılması işlemine ne ad verilir?",
+    "Overclock (Hız aşırtma)",
+    [
+      "Undervolt",
+      "Defragment",
+      "Backup"
+    ]
+  ],
+  [
+    "Sinemada kameranın sabit bir noktada durarak sağa veya sola yatay taranması hareketine ne denir?",
+    "Pan",
+    [
+      "Tilt",
+      "Dolly",
+      "Zoom"
+    ]
+  ],
+  [
+    "19 Mayıs 1919'da Mustafa Kemal Paşa'nın Samsun'a çıkışıyla başlayan süreç Türk tarihinde nasıl adlandırılır?",
+    "Millî Mücadele (Kurtuluş Savaşı)",
+    [
+      "Tanzimat Dönemi",
+      "Fetret Devri",
+      "Lale Devri"
+    ]
+  ],
+  [
+    "Penguenler hangi yarım kürede doğal olarak yaşar (Kuzey Kutbu'nda doğal yaşamazlar)?",
+    "Güney Yarım Küre",
+    [
+      "Yalnızca Kuzey Kutbu",
+      "Yalnızca ekvator çizgisinde",
+      "Yalnızca Akdeniz'de"
+    ]
+  ],
+  [
+    "Mısır'ın başkenti neresidir?",
+    "Kahire",
+    [
+      "İskenderiye",
+      "Gize",
+      "Luksor"
+    ]
+  ],
+  [
+    "Dünyada uçabilen tek memeli takımı hangisidir?",
+    "Yarasalar (Chiroptera)",
+    [
+      "Uçan sincaplar",
+      "Penguenler",
+      "Albatroslar"
+    ]
+  ],
+  [
+    "Yapılan son işlemi geri almak için yaygın kullanılan klavye kısayolu hangisidir?",
+    "Ctrl + Z",
+    [
+      "Ctrl + Y",
+      "Ctrl + P",
+      "Ctrl + F"
+    ]
+  ],
+  [
+    "Ağ bağlantısı hızını ölçerken yaygın kullanılan megabit/saniye biriminin kısaltması hangisidir?",
+    "Mbps",
+    [
+      "mg/dL",
+      "°C",
+      "dB"
+    ]
+  ],
+  [
+    "Anadolu'da kurulan ve başkentleri Hattuşa olan uygarlık hangisidir?",
+    "Hititler",
+    [
+      "Frigler",
+      "İyonlar",
+      "Sümerler"
+    ]
+  ],
+  [
+    "Büyük kütleli yıldızların ömrünün sonunda gerçekleşen güçlü patlamaya ne denir?",
+    "Süpernova",
+    [
+      "Ekinoks",
+      "Gelgit",
+      "Tutulma"
+    ]
+  ],
+  [
+    "Felsefede Immanuel Kant'ın 'sentetik a priori' yargılarla temel olarak yanıt aradığı soru hangisidir?",
+    "Saf matematik ve doğa bilimi nasıl mümkün olur?",
+    [
+      "Ahlaki eylemin haz ile ilişkisi nedir?",
+      "Dil ve düşünce ayrı mıdır?",
+      "Devlet otoritesi nereden doğar?"
+    ]
+  ],
+  [
+    "14. yüzyılda Avrasya'da büyük nüfus kayıplarına yol açan salgın hastalık tarihçede genellikle nasıl adlandırılır?",
+    "Kara Ölüm (Veba)",
+    [
+      "İspanyol Gribi",
+      "Çiçek Hastalığı",
+      "Kolera"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'C' simgesiyle gösterilen element hangisidir?",
+    "Karbon",
+    [
+      "Kalsiyum",
+      "Klor",
+      "Krom"
+    ]
+  ],
+  [
+    "Ağ trafiğini belirlenen güvenlik kurallarına göre denetleyen ve istenmeyen bağlantıları engelleyen sistem hangisidir?",
+    "Firewall (Güvenlik duvarı)",
+    [
+      "Switch",
+      "Modem",
+      "Hub"
+    ]
+  ],
+  [
+    "Elektrik akımının birimi nedir?",
+    "Amper (A)",
+    [
+      "Volt (V)",
+      "Ohm (Ω)",
+      "Farad (F)"
+    ]
+  ],
+  [
+    "PWA (Progressive Web App) uygulamalarının cihaz ekranına eklenme, isim ve simge ayarlarını tanımlayan dosya hangisidir?",
+    "manifest.json",
+    [
+      "robots.txt",
+      "requirements.txt",
+      "procfile"
+    ]
+  ],
+  [
+    "Develerin hörgüçlerinde temel olarak ne depolanır?",
+    "Yağ dokusu",
+    [
+      "Saf su",
+      "Hava",
+      "Kum"
+    ]
+  ],
+  [
+    "Jüpiter'in volkanik aktivitesiyle tanınan en içteki büyük uydusu hangisidir?",
+    "Io",
+    [
+      "Europa",
+      "Ganymede",
+      "Triton"
+    ]
+  ],
+  [
+    "Klasik müzikte yaylı çalgılar dörtlüsü (string quartet) genellikle hangi çalgılardan oluşur?",
+    "İki keman, viyola ve viyolonsel",
+    [
+      "Piyano, flüt, trompet ve davul",
+      "Gitar, bağlama, ney ve kanun",
+      "Keman, saksafon, arp ve org"
+    ]
+  ],
+  [
+    "|2x - 6| = 10 denkleminin pozitif kökü kaçtır?",
+    "8",
+    [
+      "2",
+      "-2",
+      "5"
+    ]
+  ],
+  [
+    "Gündelik yaşamda dengeli beslenmede lifli gıdaların (sebze, meyve, tam tahıllar) öne çıkmasının temel faydalarından biri nedir?",
+    "Sindirim sisteminin düzenli çalışmasına ve tokluk hissine destek olması",
+    [
+      "Suyu tamamen emmesi",
+      "Protein sentezini durdurması",
+      "Vitaminleri tüketmesi"
+    ]
+  ],
+  [
+    "1917 yılında Rusya'da iktidarın Bolşeviklere geçmesiyle sonuçlanan devrim hangisidir?",
+    "Ekim Devrimi (Bolşevik Devrimi)",
+    [
+      "1905 Devrimi",
+      "Şubat Devrimi",
+      "Kadife Devrim"
+    ]
+  ],
+  [
+    "Kurtuluş Savaşı'nın askeri safhasını fiilen sona erdiren ve Doğu Trakya'nın savaşsız kurtarılmasını sağlayan ateşkes antlaşması hangisidir?",
+    "Mudanya Mütarekesi",
+    [
+      "Mondros Mütarekesi",
+      "Sevr Antlaşması",
+      "Gümrü Antlaşması"
+    ]
+  ],
+  [
+    "2x + y = 11 ve x - y = 4 denklem sisteminde x kaçtır?",
+    "5",
+    [
+      "3",
+      "4",
+      "6"
+    ]
+  ],
+  [
+    "Su normal basınçta kaç derecede kaynar?",
+    "100",
+    [
+      "90",
+      "80",
+      "110"
+    ]
+  ],
+  [
+    "Akdeniz ticaretinde alfabenin gelişimine katkı sunan ve denizcilikleriyle öne çıkan antik topluluk hangisidir?",
+    "Fenikeliler",
+    [
+      "Sümerler",
+      "İnkalar",
+      "Aztekler"
+    ]
+  ],
+  [
+    "Dünyanın en kalabalık ülkesi sıralamasında ilk sıralarda yer alan Güney Asya ülkesi hangisidir?",
+    "Hindistan",
+    [
+      "İzlanda",
+      "Norveç",
+      "Yeni Zelanda"
+    ]
+  ],
+  [
+    "Basketbolda faul çizgisinden kullanılan serbest atışların isabetli olması halinde takıma kaç sayı kazandırır?",
+    "1 sayı",
+    [
+      "2 sayı",
+      "3 sayı",
+      "4 sayı"
+    ]
+  ],
+  [
+    "Edebiyatta bir eserde olayların anlatıldığı bakış açılarından, anlatıcının karakterlerin iç dünyasını ve düşüncelerini de bilerek anlattığı tür hangisidir?",
+    "İlahi (hakim) bakış açısı",
+    [
+      "Kahraman bakış açısı",
+      "Gözlemci bakış açısı",
+      "İkinci tekil şahıs"
+    ]
+  ],
+  [
+    "Hızdaki değişim hızını ifade eden fiziksel büyüklük hangisidir?",
+    "İvme",
+    [
+      "Enerji",
+      "Güç",
+      "Basınç"
+    ]
+  ],
+  [
+    "Polenlerin dişi organa taşınması sürecine botanikte ne ad verilir?",
+    "Tozlaşma",
+    [
+      "Çimlenme",
+      "Buharlaşma",
+      "Solunum"
+    ]
+  ],
+  [
+    "Kızılötesi gözlemleriyle erken evren ve ötegezegen araştırmalarında öne çıkan uzay teleskobu hangisidir?",
+    "James Webb Uzay Teleskobu",
+    [
+      "Galileo Sondası",
+      "Kepler Modülü",
+      "New Horizons"
+    ]
+  ],
+  [
+    "Karıncaların yuvalarından besin kaynağına giden yolu bulmada ve diğer işçilere yön göstermede en çok yararlandıkları kimyasal sinyallere ne ad verilir?",
+    "Feromonlar",
+    [
+      "Hormonlar",
+      "Enzimler",
+      "Antikorlar"
+    ]
+  ],
+  [
+    "23 Nisan 1920'de Ankara'da açılan Büyük Millet Meclisi'nin temel amacı neydi?",
+    "Ulusal egemenliğe dayalı olarak vatanın bağımsızlığını ve bütünlüğünü sağlamak",
+    [
+      "İtilaf devletleriyle mandaterlik kurmak",
+      "Saltanat şurasını toplamak",
+      "Yabancı kapitülasyonları genişletmek"
+    ]
+  ],
+  [
+    "İngiltere'de Salisbury Ovası'nda yer alan dikili taşlardan oluşan tarih öncesi anıt hangisidir?",
+    "Stonehenge",
+    [
+      "Partenon",
+      "Piramitler",
+      "Angkor Wat"
+    ]
+  ],
+  [
+    "İspanya ile özdeşleşen, gitar, şarkı ve ritmik ayak vuruşlarıyla tanınan müzik ve dans kültürü hangisidir?",
+    "Flamenko",
+    [
+      "Bossa Nova",
+      "Reggae",
+      "Polka"
+    ]
+  ],
+  [
+    "Topraktan su ve mineralleri emerek bitkiye taşıyan temel organ hangisidir?",
+    "Kök",
+    [
+      "Taç yaprak",
+      "Polen",
+      "Tohum kabuğu"
+    ]
+  ],
+  [
+    "24 Temmuz 1923 tarihinde imzalanan ve Türkiye Cumhuriyeti'nin bağımsızlığını uluslararası alanda tescilleyen antlaşma hangisidir?",
+    "Lozan Barış Antlaşması",
+    [
+      "Sevr Antlaşması",
+      "Mondros Mütarekesi",
+      "Montrö Sözleşmesi"
+    ]
+  ],
+  [
+    "Maddelerin moleküllerinin kendi kinetik enerjileriyle yoğun oldukları bölgeden az yoğun oldukları bölgeye yayılması olayı nedir?",
+    "Difüzyon",
+    [
+      "Süblimleşme",
+      "Donma",
+      "İletim"
+    ]
+  ],
+  [
+    "Saf suyun 25 °C'deki pH değeri kaç kabul edilir?",
+    "7",
+    [
+      "0",
+      "14",
+      "1"
+    ]
+  ],
+  [
+    "İstiklal Marşı'nın bestecisi kimdir?",
+    "Osman Zeki Üngör",
+    [
+      "Mehmet Akif Ersoy",
+      "Zeki Müren",
+      "Münir Nurettin Selçuk"
+    ]
+  ],
+  [
+    "1 Kasım 1922 tarihinde gerçekleştirilen ve siyasi/hukuki çift başlılığı sona erdiren gelişme hangisidir?",
+    "Saltanatın kaldırılması",
+    [
+      "Harf İnkılabı",
+      "Soyadı Kanunu",
+      "Medeni Kanun'un kabulü"
+    ]
+  ],
+  [
+    "Geometrik dizisinde ilk terimi 3 ve ortak çarpanı 2 olan dizinin 5. terimi kaçtır?",
+    "48",
+    [
+      "24",
+      "32",
+      "96"
+    ]
+  ],
+  [
+    "Kullanıcının yetkisiz erişim girişiminde bulunduğunu gösteren yaygın HTTP durum kodu hangisidir?",
+    "403",
+    [
+      "200",
+      "204",
+      "301"
+    ]
+  ],
+  [
+    "Kullanıcının bir ürün veya uygulama ile etkileşimi sırasındaki genel akış, kolaylık ve memnuniyetine odaklanan kavram hangisidir?",
+    "UX (Kullanıcı Deneyimi)",
+    [
+      "GPU",
+      "PSU",
+      "SATA"
+    ]
+  ],
+  [
+    "Modern Olimpiyat Oyunları'nın başlatılmasında öncü rol oynayan Fransız eğitimci ve tarihçi kimdir?",
+    "Pierre de Coubertin",
+    [
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Louis Pasteur"
+    ]
+  ],
+  [
+    "Samanyolu Galaksisi'ne en yakın büyük sarmal galaksilerden biri hangisidir?",
+    "Andromeda Galaksisi",
+    [
+      "Sombrero Galaksisi",
+      "Whirlpool Galaksisi",
+      "Triangulum X-1"
+    ]
+  ],
+  [
+    "Atletizmde sırıkla atlama branşında sporcu hangi ekipmandan yararlanır?",
+    "Esnek sırık",
+    [
+      "Gülle",
+      "Disk",
+      "Cirit"
+    ]
+  ],
+  [
+    "x² - 16 ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+    "(x - 4)(x + 4)",
+    [
+      "(x - 8)(x + 2)",
+      "(x - 4)²",
+      "(x - 16)(x + 1)"
+    ]
+  ],
+  [
+    "Mutlak sıfır noktası Kelvin ölçeğinde kaç kelvindir?",
+    "0 K",
+    [
+      "273,15 K",
+      "100 K",
+      "-273 K"
+    ]
+  ],
+  [
+    "Hücresel solunumda pirüvatın mitokondriye girip asetil-CoA'ya dönüştürülmesi ve sitrik asit döngüsü sonucunda yüksek enerjili elektron taşıyıcıları (NADH, FADH2) hangi aşamada yoğun üretilir?",
+    "Sitrik asit döngüsü ve oksidatif fosforilasyon süreci",
+    [
+      "Glikoliz öncesi hazırlık",
+      "Laktik asit fermantasyonu",
+      "Fotosentezin karanlık evresi"
+    ]
+  ],
+  [
+    "Web uygulamalarında kullanıcı girdilerinin yeterince filtrelenmemesi sonucu sayfaya zararlı betik enjekte edilmesine dayalı güvenlik açığı nedir?",
+    "XSS (Cross-Site Scripting)",
+    [
+      "RAID",
+      "BIOS",
+      "DNS"
+    ]
+  ],
+  [
+    "Bir web kaynağının kalıcı olarak başka bir adrese taşındığını bildiren HTTP durum kodu hangisidir?",
+    "301",
+    [
+      "404",
+      "503",
+      "401"
+    ]
+  ],
+  [
+    "Fizikte ışığın bir ortamdaki hızının boşluktaki ışık hızına oranına ne ad verilir?",
+    "Kırılma indisi",
+    [
+      "Özgül ısı",
+      "Manyetik geçirgenlik",
+      "İç direnç"
+    ]
+  ],
+  [
+    "Türkiye'nin ilk yerli gözlem uydularından biri olarak bilinen ve uzaya gönderilen uydu hangisidir?",
+    "RASAT",
+    [
+      "Apollo 11",
+      "Voyager 1",
+      "Hubble"
+    ]
+  ],
+  [
+    "Veritabanlarında sorgu hızını artırmak için sütunlara oluşturulan veri yapısına ne ad verilir?",
+    "Index (İndeks)",
+    [
+      "Backup",
+      "Log",
+      "Schema"
+    ]
+  ],
+  [
+    "Kuzey Yarım Küre'de yaz gündönümü genellikle hangi ayda yaşanır?",
+    "Haziran",
+    [
+      "Aralık",
+      "Mart",
+      "Eylül"
+    ]
+  ],
+  [
+    "Kısa mesafeli kablosuz veri alışverişi sağlayan ve temassız ödeme/kart okutmada kullanılan teknoloji hangisidir?",
+    "NFC",
+    [
+      "Bluetooth Mesh",
+      "Fiber optik",
+      "Ethernet"
+    ]
+  ],
+  [
+    "Osmanlı ve İslam sanatında güzel yazı yazma sanatına ne ad verilir?",
+    "Hat sanatı (Kaligrafi)",
+    [
+      "Ebru",
+      "Vitray",
+      "Mozaik"
+    ]
+  ],
+  [
+    "Kasların kasılması ve sinir iletimi gibi süreçlerde rol oynayan temel elektrolit minerallerden biri hangisidir?",
+    "Potasyum (veya sodyum, kalsiyum)",
+    [
+      "Altın",
+      "Gümüş",
+      "Kurşun"
+    ]
+  ],
+  [
+    "Dijital görüntülerde renklerin Kırmızı, Yeşil ve Mavi bileşenlerinin karışımıyla ifade edildiği model hangisidir?",
+    "RGB",
+    [
+      "CMYK",
+      "ASCII",
+      "UTF-8"
+    ]
+  ],
+  [
+    "Anayasa hukukunda yasama organının çıkardığı bir kanunun anayasaya uygunluğunu denetleyen mekanizmaya ne ad verilir?",
+    "Anayasa yargısı / norm denetimi",
+    [
+      "İdari vesayet",
+      "Kanun hükmünde kararname",
+      "Meclis soruşturması"
+    ]
+  ],
+  [
+    "Bitkilerde yapraklardaki stomalar aracılığıyla suyun buhar halinde atmosfere verilmesine ne ad verilir?",
+    "Terleme (Transpirasyon)",
+    [
+      "İndirgenme",
+      "Çimlenme",
+      "Aşılama"
+    ]
+  ],
+  [
+    "İtalya'nın başkenti neresidir?",
+    "Roma",
+    [
+      "Milano",
+      "Venedik",
+      "Napoli"
+    ]
+  ],
+  [
+    "Cümlede duyguları, seslenmeleri veya doğal sesleri ifade eden sözcük türü hangisidir?",
+    "Ünlem",
+    [
+      "Zarf",
+      "Sıfat",
+      "İsim"
+    ]
+  ],
+  [
+    "Gündelik yaşamda pil atıklarının normal evsel çöpe atılmaması yerine ayrı toplanmasının temel nedeni nedir?",
+    "Ağır metallerin ve kimyasalların toprağa ve suya karışmasını önlemek",
+    [
+      "Pilleri yeniden şişirmek",
+      "Çöp kutusunu hafifletmek",
+      "Koku yaymasını sağlamak"
+    ]
+  ],
+  [
+    "pH değeri 7'nin altında olan sulu çözeltiler genel olarak nasıl sınıflandırılır?",
+    "Asidik",
+    [
+      "Bazik (alkali)",
+      "Nötr",
+      "Tuzlu"
+    ]
+  ],
+  [
+    "Kurtuluş Savaşı'nda Batı Cephesi'nde Yunan ordusunun durdurulduğu ve taarruz üstünlüğünün Türk ordusuna geçtiği muharebe hangisidir?",
+    "İnönü Muharebeleri (veya Sakarya Meydan Muharebesi)",
+    [
+      "Kösedağ Savaşı",
+      "Ankara Savaşı",
+      "Plevne Savunması"
+    ]
+  ],
+  [
+    "Gümüşün periyodik tablodaki simgesi nedir?",
+    "Ag",
+    [
+      "Au",
+      "Al",
+      "Cu"
+    ]
+  ],
+  [
+    "Monitör veya ekranların saniyede görüntüyü kaç kez yenilediğini belirten büyüklük hangisidir?",
+    "Yenileme hızı (Hz)",
+    [
+      "Kapasite (GB)",
+      "Direnç (Ω)",
+      "Voltaj (V)"
+    ]
+  ],
+  [
+    "Mobil cihazların ağlarda benzersiz donanım kimliği genellikle nasıl adlandırılır?",
+    "IMEI",
+    [
+      "CSS",
+      "SQL",
+      "HTTP"
+    ]
+  ],
+  [
+    "Kapalı bir kaptaki akışkana uygulanan basıncın, akışkan tarafından her yöne ve eşit büyüklükte iletilmesini ifade eden ilke nedir?",
+    "Pascal ilkesi",
+    [
+      "Arşimet ilkesi",
+      "Bernoulli ilkesi",
+      "Hooke yasası"
+    ]
+  ],
+  [
+    "Bulut bilişimde sunucu, depolama ve ağ gibi temel altyapı kaynaklarının hizmet olarak sunulduğu model hangisidir?",
+    "IaaS (Infrastructure as a Service)",
+    [
+      "USB",
+      "VGA",
+      "SATA"
+    ]
+  ],
+  [
+    "Fransa'nın Paris kentinde bulunan dünyaca ünlü müze hangisidir?",
+    "Louvre Müzesi",
+    [
+      "British Museum",
+      "Prado Müzesi",
+      "Uffizi Galerisi"
+    ]
+  ],
+  [
+    "Yaz aylarında aşırı sıcak ve kuraklığa karşı metabolizmasını yavaşlatarak uyku benzeri duruma geçme olayına ne ad verilir?",
+    "Estivasyon (Yaz uykusu)",
+    [
+      "Hibernasyon",
+      "Göç",
+      "Tüy dökümü"
+    ]
+  ],
+  [
+    "Maddi ve maddi olmayan duran varlıkların kullanım ve yıpranma sonucu değerindeki azalmanın muhasebe karşılığı nedir?",
+    "Amortisman",
+    [
+      "Enflasyon",
+      "Kredi",
+      "İhracat"
+    ]
+  ],
+  [
+    "18. yüzyılın sonlarından itibaren buhar makinesi, tekstil ve makineleşmeyle üretim biçimini köklü biçimde değiştiren süreç hangisidir?",
+    "Sanayi Devrimi",
+    [
+      "Rönesans",
+      "Haçlı Seferleri",
+      "Kavimler Göçü"
+    ]
+  ],
+  [
+    "Büyük bölümü buz, toz ve kayadan oluşan ve Güneş'e yaklaştıkça kuyruk geliştiren gök cismi hangisidir?",
+    "Kuyruklu yıldız",
+    [
+      "Gezegenimsi",
+      "Pulzar",
+      "Kuazar"
+    ]
+  ],
+  [
+    "İnsan vücudunda kanın pıhtılaşmasında görev alan kan elemanları hangileridir?",
+    "Trombositler (Kan pulcukları)",
+    [
+      "Alyuvarlar",
+      "Akyuvarlar",
+      "Nöronlar"
+    ]
+  ],
+  [
+    "√72 + √32 ifadesinin sadeleşmiş biçimi hangisidir?",
+    "10√2",
+    [
+      "8√2",
+      "12√2",
+      "6√5"
+    ]
+  ],
+  [
+    "Bir cismin sıcaklığını artırmak için verilmesi gereken ısı miktarının, cismin kütlesi ve sıcaklık değişimiyle ilişkisini tanımlayan özellik nedir?",
+    "Özgül ısı kapasitesi",
+    [
+      "Yoğunluk",
+      "Basınç",
+      "Viskozite"
+    ]
+  ],
+  [
+    "Mavi balinalar hangi hayvan sınıfına girer?",
+    "Memeliler",
+    [
+      "Balıklar",
+      "Kıkırdaklı balıklar",
+      "Sürüngenler"
+    ]
+  ],
+  [
+    "Değişen manyetik akının kapalı bir devrede indüklenmiş elektromotor kuvvet (EMK) oluşturmasını açıklayan ilke nedir?",
+    "Faraday elektromanyetik indüksiyon yasası",
+    [
+      "Arşimet ilkesi",
+      "Hooke yasası",
+      "Coulomb yasası"
+    ]
+  ],
+  [
+    "Yerel ağdaki cihazları kablolu olarak birbirine bağlayan ve trafiği hedef porta ileten ağ cihazı hangisidir?",
+    "Switch (Anahtar)",
+    [
+      "Mikrofon",
+      "Hoparlör",
+      "Monitör"
+    ]
+  ],
+  [
+    "İstenen kaynağın sunucuda bulunamadığını belirten yaygın HTTP durum kodu hangisidir?",
+    "404",
+    [
+      "200",
+      "201",
+      "304"
+    ]
+  ],
+  [
+    "1526 yılında Kanuni Sultan Süleyman komutasındaki Osmanlı ordusunun Macaristan krallığını yendiği savaş hangisidir?",
+    "Mohaç Meydan Muharebesi",
+    [
+      "Preveze Deniz Savaşı",
+      "İnebahtı Deniz Savaşı",
+      "Zenta Savaşı"
+    ]
+  ],
+  [
+    "Varlıkların nakde çevrilme hızını ve kolaylığını ifade eden finans kavramı hangisidir?",
+    "Likidite",
+    [
+      "Amortisman",
+      "Kredi notu",
+      "Temettü"
+    ]
+  ],
+  [
+    "Çiçekli bitkilerde erkek üreme organının başçık kısmında üretilen toz yapı nedir?",
+    "Polen",
+    [
+      "Klorofil",
+      "Nektar",
+      "Stoma"
+    ]
+  ],
+  [
+    "Kanın normal pıhtılaşma sürecinde rol oynayan temel vitamin hangisidir?",
+    "K vitamini",
+    [
+      "A vitamini",
+      "C vitamini",
+      "E vitamini"
+    ]
+  ],
+  [
+    "Bir olayın gerçek nedeninin dışında, güzel ve edebi bir nedene bağlanması sanatına ne ad verilir?",
+    "Hüsn-i talil",
+    [
+      "Kinaye",
+      "Tezat",
+      "Mübalağa"
+    ]
+  ],
+  [
+    "Dijital ses kaydında sürekli ses dalgasının belirli zaman aralıklarında sayısal değerlere dönüştürülmesine ne ad verilir?",
+    "Örnekleme (Sampling)",
+    [
+      "Sürükleme",
+      "Kırpma",
+      "İndeksleme"
+    ]
+  ],
+  [
+    "Bir sözcüğün hem gerçek hem de mecaz anlama gelebilecek biçimde kullanılmasıyla oluşan edebi sanat hangisidir?",
+    "Kinaye",
+    [
+      "Tezat",
+      "Hüsn-i talil",
+      "Tecahül-i arif"
+    ]
+  ],
+  [
+    "Türk tarihinde bilinen ilk yerleşik hayata geçen ve Maniheizm'i resmi din kabul eden Türk devleti hangisidir?",
+    "Uygurlar",
+    [
+      "Göktürkler",
+      "Avarlar",
+      "Hazarlar"
+    ]
+  ],
+  [
+    "Şeker veya tuz yoğunluğunu artırarak mikroorganizmaların su kaybetmesini sağlayan saklama yöntemi hangisidir?",
+    "Şekerleme veya salamura / tuzlama",
+    [
+      "Havalandırma",
+      "Dondurma çözme",
+      "Eleme"
+    ]
+  ],
+  [
+    "Antik Dünyanın Yedi Harikası'ndan günümüze büyük ölçüde ayakta kalan tek yapı hangisidir?",
+    "Gize Piramitleri",
+    [
+      "Babil'in Asma Bahçeleri",
+      "Rodos Heykeli",
+      "İskenderiye Feneri"
+    ]
+  ],
+  [
+    "Tarayıcı tarafında web sayfalarına etkileşim ve dinamik davranış kazandıran yaygın betik dili hangisidir?",
+    "JavaScript",
+    [
+      "HTML",
+      "XML",
+      "YAML"
+    ]
+  ],
+  [
+    "Yılanların koku alma duyusuna yardımcı olan ve ağız tavanında bulunan özel duyu organına ne ad verilir?",
+    "Jacobson organı (Vomeronazal organ)",
+    [
+      "Kulak kepçesi",
+      "Yüzgeç",
+      "Solungaç kapağı"
+    ]
+  ],
+  [
+    "Isının doğrudan temas eden maddeler aracılığıyla aktarılma yollarından biri hangisidir?",
+    "İletim (Kondüksiyon)",
+    [
+      "Kırılma",
+      "Yansıma",
+      "Kutuplaşma"
+    ]
+  ],
+  [
+    "1618-1648 yılları arasında Orta Avrupa'da başlayan ve Westphalia Antlaşması ile sona eren büyük savaş hangisidir?",
+    "Otuz Yıl Savaşları",
+    [
+      "Yüz Yıl Savaşları",
+      "Napolyon Savaşları",
+      "Balkan Savaşları"
+    ]
+  ],
+  [
+    "İskoçya'nın geleneksel üflemeli çalgısı hangisidir?",
+    "Gayda",
+    [
+      "Akordeon",
+      "Ksilofon",
+      "Tef"
+    ]
+  ],
+  [
+    "İnsan dışındaki varlıkların konuşturulması sanatına edebiyatta ne ad verilir?",
+    "İntak",
+    [
+      "Tezat",
+      "Kinaye",
+      "Tariz"
+    ]
+  ],
+  [
+    "Büyük dil modellerinde (LLM) metinlerin işlenmeden önce bölündüğü kelime veya alt kelime parçalarına ne ad verilir?",
+    "Token",
+    [
+      "Pixel",
+      "Sector",
+      "Socket"
+    ]
+  ],
+  [
+    "Gündelik yaşamda bir metni kopyalamak için Windows/Linux klavyelerinde yaygın kullanılan kısayol hangisidir?",
+    "Ctrl + C",
+    [
+      "Ctrl + V",
+      "Ctrl + Z",
+      "Ctrl + X"
+    ]
+  ],
+  [
+    "İşletim sisteminde bir programın çalışabilmesi için gereken en temel kaynakların tahsis edilmesini sağlayan bileşen hangisidir?",
+    "Çekirdek (Kernel)",
+    [
+      "Tarayıcı sekmesi",
+      "Yazı tipi",
+      "Duvar kağıdı"
+    ]
+  ],
+  [
+    "Fiber optik kablolarda veri iletimi hangi fiziksel taşıyıcı ile gerçekleşir?",
+    "Işık sinyalleri",
+    [
+      "Bakır tel elektrik akımı",
+      "Radyo dalgası",
+      "Ses titreşimi"
+    ]
+  ],
+  [
+    "1517 yılında Martin Luther'in doksan beş teziyle tetiklenen ve Hristiyanlık içinde mezhepsel bölünmelere yol açan hareket hangisidir?",
+    "Reform",
+    [
+      "Rönesans",
+      "Coğrafi Keşifler",
+      "Sanayi Devrimi"
+    ]
+  ],
+  [
+    "Türkçede isimlerin önüne gelerek onları niteleyen veya belirten sözcük türü hangisidir?",
+    "Sıfat (Ön ad)",
+    [
+      "Zamir",
+      "Bağlaç",
+      "Ünlem"
+    ]
+  ],
+  [
+    "Resim sanatında uzaktaki nesnelerin daha küçük, yakın nesnelerin daha büyük ve çizgilerin ufuk çizgisinde birleşecek biçimde gösterilmesi tekniği nedir?",
+    "Perspektif",
+    [
+      "Kolaj",
+      "Gravür",
+      "Fresk"
+    ]
+  ],
+  [
+    "Git sürüm kontrol sisteminde mevcut değişiklikleri yerel depoya yeni bir kayıt noktası olarak ekleyen komut hangisidir?",
+    "git commit",
+    [
+      "git format",
+      "git wipe",
+      "git ping"
+    ]
+  ],
+  [
+    "Yarasaların karanlıkta yön bulmak ve avlanmak için kullandıkları ses yansımalı yöntem nedir?",
+    "Ekolokasyon",
+    [
+      "Fotosentez",
+      "Kamufle olma",
+      "Göç"
+    ]
+  ],
+  [
+    "Atina demokrasisinin gelişiminde reformlarıyla öne çıkan devlet adamlarından biri kimdir?",
+    "Solon (veya Kleisthenes)",
+    [
+      "Hannibal",
+      "Attila",
+      "Cengiz Han"
+    ]
+  ],
+  [
+    "6 kişilik bir gruptan 2 kişilik bir ekip kaç farklı şekilde seçilebilir?",
+    "15",
+    [
+      "30",
+      "12",
+      "20"
+    ]
+  ],
+  [
+    "Kimyasal tepkimelerde dengeyi veya hızı etkileyebilen, tepkime sonunda tüketilmeden kalan maddelere ne ad verilir?",
+    "Katalizör",
+    [
+      "Çözelti",
+      "İzotop",
+      "Polimer"
+    ]
+  ],
+  [
+    "Köpekbalıklarının su altındaki çok zayıf elektrik alanlarını algılamasına yardımcı olan duyusal yapı hangisidir?",
+    "Lorenzini ampulleri",
+    [
+      "Hava kesesi",
+      "Kuyruk yüzgeci",
+      "Pullar"
+    ]
+  ],
+  [
+    "Canlı hücrelerde glikoz gibi besinlerin oksijen varlığında parçalanarak ATP enerjisi elde edilmesine ne denir?",
+    "Oksijenli solunum",
+    [
+      "Fotosentez",
+      "Transpirasyon",
+      "Tozlaşma"
+    ]
+  ],
+  [
+    "Dünyanın en yüksek dağı hangisidir?",
+    "Everest",
+    [
+      "K2",
+      "Ağrı Dağı",
+      "Mont Blanc"
+    ]
+  ],
+  [
+    "Türkçe dahil dünya dillerindeki karakterleri standart biçimde kodlamak için en yaygın kullanılan karakter kodlaması hangisidir?",
+    "UTF-8",
+    [
+      "EBCDIC",
+      "WAV",
+      "BMP"
+    ]
+  ],
+  [
+    "Bir aracın 180 km yolu sabit hızla 3 saatte alabilmesi için saatteki ortalama hızı kaç km olmalıdır?",
+    "60 km/sa",
+    [
+      "50 km/sa",
+      "70 km/sa",
+      "90 km/sa"
+    ]
+  ],
+  [
+    "Bir kişinin gelirinin vergi ve zorunlu kesintiler düşüldükten sonra elinde kalan net kısmına ne denir?",
+    "Harcanabilir gelir",
+    [
+      "Brüt hasıla",
+      "Sabit sermaye",
+      "Amortisman"
+    ]
+  ],
+  [
+    "Türk halk müziğinde uzun sap veya kısa sap olarak da bilinen telli çalgı hangisidir?",
+    "Bağlama",
+    [
+      "Kanun",
+      "Ud",
+      "Ney"
+    ]
+  ],
+  [
+    "Yetişkin bir insanda yirmi yaş dişleri dahil tam diş diziliminde genellikle kaç diş bulunur?",
+    "32",
+    [
+      "20",
+      "28",
+      "36"
+    ]
+  ],
+  [
+    "Bir işi 6 usta günde eşit hızda çalışarak 8 günde bitiriyorsa, aynı hızdaki 4 usta aynı işi kaç günde bitirir?",
+    "12 gün",
+    [
+      "9 gün",
+      "10 gün",
+      "16 gün"
+    ]
+  ],
+  [
+    "İki boylam arası yerel saat farkı kaç dakikadır?",
+    "4 dakika",
+    [
+      "10 dakika",
+      "60 dakika",
+      "1 dakika"
+    ]
+  ],
+  [
+    "Sıcaklığın santigrat (°C) ile Fahrenheit (°F) ölçekleri arasında suyun normal atmosfer basıncında donma noktası kaç derecedir?",
+    "0 °C ve 32 °F",
+    [
+      "100 °C ve 212 °F",
+      "-273 °C ve 0 °F",
+      "20 °C ve 68 °F"
+    ]
+  ],
+  [
+    "Dijital güvenlikte parolaların düz metin yerine kriptografik özet (hash) değerleriyle saklanmasının temel amacı nedir?",
+    "Veritabanı sızsa bile asıl parolaların doğrudan görünmesini engellemek",
+    [
+      "Parolaları daha uzun yapmak",
+      "İnternet hızını artırmak",
+      "Ekran çözünürlüğünü yükseltmek"
+    ]
+  ],
+  [
+    "Enerji veya işin SI birimi nedir?",
+    "Joule (J)",
+    [
+      "Watt (W)",
+      "Amper (A)",
+      "Volt (V)"
+    ]
+  ],
+  [
+    "Gündüz ve gece sürelerinin yıl içinde yaklaşık eşitlendiği günlere astronomide ne ad verilir?",
+    "Ekinoks",
+    [
+      "Gün dönümü",
+      "Tutulma",
+      "Günberi"
+    ]
+  ],
+  [
+    "Başkenti Gordion olan ve 'tapates' adı verilen kilimleriyle bilinen Anadolu uygarlığı hangisidir?",
+    "Frigler",
+    [
+      "Hititler",
+      "İyonlar",
+      "Fenikeliler"
+    ]
+  ],
+  [
+    "Kuantum mekaniğinde iki parçacığın birbirinden uzak olsalar bile tek bir ortak kuantum durumuyla tanımlanması olayına ne ad verilir?",
+    "Kuantum dolanıklık",
+    [
+      "Fotoelektrik etki",
+      "Doppler kayması",
+      "Termal genleşme"
+    ]
+  ],
+  [
+    "Atletizmde maraton koşusunun standart mesafesi yaklaşık kaç kilometredir?",
+    "42,195 km",
+    [
+      "10 km",
+      "21,1 km",
+      "100 km"
+    ]
+  ],
+  [
+    "MÖ 1274 yılında Mısır firavunu II. Ramses ile Hitit kralı III. Hattuşili arasında imzalanan ve tarihte bilinen en eski yazılı antlaşmalardan biri olan antlaşma hangisidir?",
+    "Kadeş Antlaşması",
+    [
+      "Westphalia Antlaşması",
+      "Versay Antlaşması",
+      "Utrecht Antlaşması"
+    ]
+  ],
+  [
+    "Isının elektromanyetik dalgalar halinde maddesel ortama ihtiyaç duymadan da aktarılabilme biçimi nedir?",
+    "Işıma (Radyasyon)",
+    [
+      "Kondüksiyon",
+      "Konveksiyon",
+      "Difüzyon"
+    ]
+  ],
+  [
+    "Dosyaları bir ağ üzerinden aktarmak için kullanılan protokol hangisidir?",
+    "FTP",
+    [
+      "JSON",
+      "PNG",
+      "MP4"
+    ]
+  ],
+  [
+    "Besinlerin emiliminin büyük kısmının gerçekleştiği sindirim sistemi bölümü hangisidir?",
+    "İnce bağırsak",
+    [
+      "Yemek borusu",
+      "Safra kesesi",
+      "Gırtlak"
+    ]
+  ],
+  [
+    "Yatay yükleri taşıyan dikey mimari taşıyıcı elemana ne ad verilir?",
+    "Sütun (veya kolon)",
+    [
+      "Kiriş",
+      "Çatı makası",
+      "Korniş"
+    ]
+  ],
+  [
+    "Satürn'ün en büyük uydusu olarak bilinen ve kalın bir atmosfere sahip olan uydu hangisidir?",
+    "Titan",
+    [
+      "Europa",
+      "Io",
+      "Callisto"
+    ]
+  ],
+  [
+    "Klasik Batı müziğinde dokuzuncu senfonisindeki 'Neşeye Övgü' bölümüyle de tanınan besteci kimdir?",
+    "Ludwig van Beethoven",
+    [
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach",
+      "Frédéric Chopin"
+    ]
+  ],
+  [
+    "İlk giren ilk çıkar (FIFO) mantığıyla çalışan temel veri yapısı hangisidir?",
+    "Queue (Kuyruk)",
+    [
+      "Stack (Yığın)",
+      "Matrix",
+      "Hash"
+    ]
+  ],
+  [
+    "Voleybolda bir takımın topu rakip sahaya göndermek için kendi sahasında yapabileceği en fazla dokunuş sayısı kaçtır?",
+    "3 dokunuş",
+    [
+      "1 dokunuş",
+      "5 dokunuş",
+      "6 dokunuş"
+    ]
+  ],
+  [
+    "Doğal kaynakların gelecek nesillerin ihtiyaçlarını gözeterek dengeli kullanımına ne denir?",
+    "Sürdürülebilirlik",
+    [
+      "Aşırı tüketim",
+      "Tek yönlülük",
+      "İzolasyon"
+    ]
+  ],
+  [
+    "Bilgisayarlarda güç kesildiğinde RAM'deki geçici verilerin silinmesinin temel nedeni nedir?",
+    "Uçucu bellek olması",
+    [
+      "Sabit diskin bozulması",
+      "Ekranın kapanması",
+      "Klavyenin çıkması"
+    ]
+  ],
+  [
+    "Ahtapotların genellikle kaç kolu bulunur?",
+    "8 kol",
+    [
+      "4 kol",
+      "12 kol",
+      "2 kol"
+    ]
+  ],
+  [
+    "Kopyalanan veya kesilen içeriği yapıştırmak için yaygın kullanılan klavye kısayolu hangisidir?",
+    "Ctrl + V",
+    [
+      "Ctrl + C",
+      "Ctrl + S",
+      "Ctrl + A"
+    ]
+  ],
+  [
+    "Bir web sayfasının mobil ve farklı ekran boyutlarına uyum sağlamasına ne denir?",
+    "Duyarlı tasarım",
+    [
+      "Sabit piksel kilidi",
+      "Çevrimdışı silme",
+      "Metin gizleme"
+    ]
+  ],
+  [
+    "Bir web sitesinin tarayıcıda ilk açılan ana sayfası genellikle hangi dosya adıyla anılır?",
+    "index.html",
+    [
+      "style.css",
+      "app.py",
+      "manifest.json"
+    ]
+  ],
+  [
+    "Cirit atmada sporcunun fırlattığı fırlatma aletinin adı nedir?",
+    "Cirit",
+    [
+      "Çekiç",
+      "Disk",
+      "Gülle"
+    ]
+  ],
+  [
+    "Teniste 'deuce' (berabere / 40-40) durumundan sonra bir oyuncunun oyunu kazanabilmesi için ne yapması gerekir?",
+    "Üst üste iki puan alması gerekir",
+    [
+      "Tek bir puan alması yeterlidir",
+      "Seti tamamlaması gerekir",
+      "Servis atmasını bırakması gerekir"
+    ]
+  ],
+  [
+    "Bir sayının 3 katının 5 eksiği, aynı sayının 2 katının 7 fazlasına eşitse bu sayı kaçtır?",
+    "12",
+    [
+      "10",
+      "14",
+      "8"
+    ]
+  ],
+  [
+    "Mobil cihazlarda pil sağlığını korumak ve enerji tüketimini azaltmak için arka plan işlemlerinin sınırlandırılmasına ne denir?",
+    "Güç tasarrufu / arka plan kısıtlama",
+    [
+      "Hız aşırtma",
+      "Kablolu aktarım",
+      "Ekran yansıtma"
+    ]
+  ],
+  [
+    "Coğrafyada bir akarsuyun denize döküldüğü yerde gelgit genliğinin çok yüksek olması nedeniyle alüvyon birikmeden deniz suyunun vadi içine girmesiyle oluşan ağız tipi hangisidir?",
+    "Haliç (Estuarine)",
+    [
+      "Delta",
+      "Kanyon",
+      "Menderes"
+    ]
+  ],
+  [
+    "İkinci Dünya Savaşı sonrasında ABD ile SSCB arasında doğrudan askeri çatışmaya dönüşmeden süren siyasi, ekonomik ve ideolojik rekabet nasıl adlandırılır?",
+    "Soğuk Savaş",
+    [
+      "Yüz Yıl Savaşları",
+      "Haçlı Seferleri",
+      "Balkan Savaşları"
+    ]
+  ],
+  [
+    "Uydu sinyalleri aracılığıyla yeryüzünde konum belirlemeye yarayan küresel uydu navigasyon sistemi hangisidir?",
+    "GPS",
+    [
+      "HTTP",
+      "SMTP",
+      "FTP"
+    ]
+  ],
+  [
+    "Fotoğraf makinesinde ışığın sensöre veya filme ulaşma süresini belirleyen ayar nedir?",
+    "Enstantane",
+    [
+      "ISO",
+      "Beyaz dengesi",
+      "Odak uzaklığı"
+    ]
+  ],
+  [
+    "Ekonomide bir mal veya hizmete olan talebin, fiyatındaki değişime verdiği duyarlılığı ifade eden kavram nedir?",
+    "Fiyat esnekliği",
+    [
+      "Enflasyon hedefi",
+      "Bütçe açığı",
+      "Cari fazla"
+    ]
+  ],
+  [
+    "Yunan mitolojisinde denizler ve depremlerle ilişkilendirilen tanrı kimdir?",
+    "Poseidon",
+    [
+      "Zeus",
+      "Hades",
+      "Apollon"
+    ]
+  ],
+  [
+    "Akdeniz ile Kızıldeniz'i birbirine bağlayan yapay kanal hangisidir?",
+    "Süveyş Kanalı",
+    [
+      "Panama Kanalı",
+      "Rhine Kanalı",
+      "Erie Kanalı"
+    ]
+  ],
+  [
+    "Ekran çözünürlüğünde '1080p' ifadesindeki 'p' harfi neyi ifade eder?",
+    "Progressive (İlerlemeli tarama)",
+    [
+      "Pixel",
+      "Power",
+      "Port"
+    ]
+  ],
+  [
+    "Sinir sisteminin temel hücrelerine ne ad verilir?",
+    "Nöron",
+    [
+      "Eritrosit",
+      "Osteosit",
+      "Kondrosit"
+    ]
+  ],
+  [
+    "İnsan kulağında dış kulak ile orta kulak arasında yer alan titreşen zar hangisidir?",
+    "Kulak zarı (Timpanik zar)",
+    [
+      "Kornea",
+      "Retina",
+      "Diyafram"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'N' simgesiyle gösterilen element hangisidir?",
+    "Azot",
+    [
+      "Neon",
+      "Sodyum",
+      "Nikel"
+    ]
+  ],
+  [
+    "Millî Mücadele'de 'Milletin bağımsızlığını, yine milletin azim ve kararı kurtaracaktır' ilkesinin yer aldığı temel belge hangisidir?",
+    "Amasya Genelgesi",
+    [
+      "Mondros Mütarekesi",
+      "Mudanya Mütarekesi",
+      "Lozan Antlaşması"
+    ]
+  ],
+  [
+    "Stres ve tehlike anlarında vücudu 'savaş ya da kaç' tepkisine hazırlayan hormonlardan biri hangisidir?",
+    "Adrenalin",
+    [
+      "Melatonin",
+      "Oksitosin",
+      "Prolaktin"
+    ]
+  ],
+  [
+    "Dünyada en yaygın kullanılan takvim sistemlerinden biri olan ve 12 aydan oluşan uluslararası sivil takvim hangisidir?",
+    "Miladi (Gregoryen) takvim",
+    [
+      "Ay takvimi",
+      "Rumi takvim",
+      "Hicri takvim"
+    ]
+  ],
+  [
+    "2³ · 2⁵ / 2⁴ işleminin sonucu kaçtır?",
+    "16",
+    [
+      "8",
+      "32",
+      "64"
+    ]
+  ],
+  [
+    "Güneş'e en yakın gezegen hangisidir?",
+    "Merkür",
+    [
+      "Venüs",
+      "Dünya",
+      "Mars"
+    ]
+  ],
+  [
+    "İnsan vücudundaki en büyük organ hangisidir?",
+    "Deri",
+    [
+      "Karaciğer",
+      "Akciğer",
+      "Kalp"
+    ]
+  ],
+  [
+    "İstatistikte doğal olarak oluşan sayısal veri kümelerinde ilk basamağın (1-9) görülme sıklığının eşit olmadığını ve '1' rakamının yaklaşık %30 oranında ilk basamakta geldiğini gösteren gözlem hangisidir?",
+    "Benford Yasası",
+    [
+      "Pareto İlkesi",
+      "Merkezi Limit Teoremi",
+      "Bayes Teoremi"
+    ]
+  ],
+  [
+    "Masa tenisinde bir set genellikle kaç sayıda tamamlanır (2 sayı fark kuralı saklı kalmak üzere)?",
+    "11 sayı",
+    [
+      "7 sayı",
+      "15 sayı",
+      "21 sayı"
+    ]
+  ],
+  [
+    "Böbreklerin temel işlevsel birimi olan yapıya ne ad verilir?",
+    "Nefron",
+    [
+      "Alveol",
+      "Kapiler",
+      "Sinaps"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'Cu' simgesiyle gösterilen element hangisidir?",
+    "Bakır",
+    [
+      "Kobalt",
+      "Krom",
+      "Kükürt"
+    ]
+  ],
+  [
+    "20 Temmuz 1936 tarihinde imzalanan ve Türk Boğazları'nın egemenlik ve geçiş rejimini düzenleyen uluslararası sözleşme hangisidir?",
+    "Montrö Boğazlar Sözleşmesi",
+    [
+      "Lozan Antlaşması",
+      "Ankara Antlaşması",
+      "Kars Antlaşması"
+    ]
+  ],
+  [
+    "Kablosuz yerel ağlarda (Wi-Fi) cihazların erişim noktasına bağlanmasını sağlayan standart ailesi hangisidir?",
+    "IEEE 802.11",
+    [
+      "IEEE 802.3",
+      "USB-C",
+      "PCIe"
+    ]
+  ],
+  [
+    "Yazılım geliştirmede kod değişikliklerinin sürümlerini takip etmek için en yaygın kullanılan araç hangisidir?",
+    "Git",
+    [
+      "Paint",
+      "Calculator",
+      "Notepad"
+    ]
+  ],
+  [
+    "Bir ülkenin başka ülkelere mal ve hizmet satmasına ne ad verilir?",
+    "İhracat",
+    [
+      "İthalat",
+      "Transit",
+      "Kredi"
+    ]
+  ],
+  [
+    "Akışkanların akmaya karşı gösterdiği iç sürtünme direncine ne ad verilir?",
+    "Viskozite",
+    [
+      "Elastisite",
+      "İletkenlik",
+      "Kırılma"
+    ]
+  ],
+  [
+    "Günlük hayatta su tasarrufu sağlamak için kısa süreli duş almak veya musluğu gereksiz açık bırakmamak neye katkı sağlar?",
+    "Tatlı su kaynaklarının korunmasına",
+    [
+      "Denizlerin tuzluluğunu artırmaya",
+      "Rüzgar hızını yükseltmeye",
+      "Güneş ışığını azaltmaya"
+    ]
+  ],
+  [
+    "SI birim sisteminde basınç birimi nedir?",
+    "Pascal (Pa)",
+    [
+      "Joule (J)",
+      "Amper (A)",
+      "Kelvin (K)"
+    ]
+  ],
+  [
+    "Bir yazılım projesinde bağımsız modüllerin bir araya getirilip tek bir çalıştırılabilir paket veya uygulama haline getirilmesine ne denir?",
+    "Build / paketleme",
+    [
+      "Silme",
+      "Yeniden adlandırma",
+      "Kapatma"
+    ]
+  ],
+  [
+    "Ay'ın Güneş'e göre konumuna bağlı olarak görünen aydınlık kısmının değişimine ne denir?",
+    "Ay'ın evreleri",
+    [
+      "Mevsimler",
+      "Gelgit döngüsü",
+      "Kutup kayması"
+    ]
+  ],
+  [
+    "Bir cisme etki eden net kuvvet sıfır ise duran cisim ne yapar?",
+    "Durmaya devam eder",
+    [
+      "Hızlanarak hareket eder",
+      "Kendi etrafında döner",
+      "Kütlesi azalır"
+    ]
+  ],
+  [
+    "Fotoğrafçılıkta sahnedeki aydınlık ve karanlık bölgeler arasındaki fark oranını ifade eden kavram nedir?",
+    "Kontrast (Karşıtlık)",
+    [
+      "Beyaz dengesi",
+      "Odak uzaklığı",
+      "Çözünürlük"
+    ]
+  ],
+  [
+    "Bir yazılımın çalışması sırasında bellekte ayrılan alanın serbest bırakılmaması nedeniyle zamanla bellek tüketiminin artması durumuna ne denir?",
+    "Bellek sızıntısı (Memory leak)",
+    [
+      "Ekran titremesi",
+      "Klavye takılması",
+      "Wi-Fi kopması"
+    ]
+  ],
+  [
+    "Ökaryot hücrelerde enerji üretimiyle (ATP sentezi) en çok ilişkilendirilen organel hangisidir?",
+    "Mitokondri",
+    [
+      "Ribozom",
+      "Lizozom",
+      "Golgi aygıtı"
+    ]
+  ],
+  [
+    "İlişkisel veritabanlarında kayıtlar arasında benzersizliği sağlayan ve başka tablolarca referans alınabilen sütun türü nedir?",
+    "Primary Key (Birincil anahtar)",
+    [
+      "Foreign Loop",
+      "Cache Tag",
+      "Index View"
+    ]
+  ],
+  [
+    "İnce harç tabakası henüz kurumadan üzerine pigment uygulanarak yapılan duvar resmi tekniğine ne ad verilir?",
+    "Fresk",
+    [
+      "Suluboya",
+      "Pastel",
+      "Kara kalem"
+    ]
+  ],
+  [
+    "Atmosfer basıncını ölçmek için kullanılan alet hangisidir?",
+    "Barometre",
+    [
+      "Termometre",
+      "Anemometre",
+      "Pusula"
+    ]
+  ],
+  [
+    "Dünyanın en derin tatlı su gölü olarak bilinen göl hangisidir?",
+    "Baykal Gölü",
+    [
+      "Tuz Gölü",
+      "Aral Gölü",
+      "Cenevre Gölü"
+    ]
+  ],
+  [
+    "Bir ürünün 400 TL olan etiket fiyatına %15 indirim yapılırsa yeni fiyatı kaç TL olur?",
+    "340 TL",
+    [
+      "355 TL",
+      "360 TL",
+      "320 TL"
+    ]
+  ],
+  [
+    "Tohumun uygun nem, sıcaklık ve oksijen koşullarında büyüyerek yeni bitki oluşturmaya başlamasına ne denir?",
+    "Çimlenme",
+    [
+      "Fotosentez",
+      "Fermantasyon",
+      "Erime"
+    ]
+  ],
+  [
+    "Brezilya'nın dünyaca tanınan canlı müzik ve dans türlerinden biri hangisidir?",
+    "Samba",
+    [
+      "Flamenco",
+      "Fado",
+      "Kanto"
+    ]
+  ],
+  [
+    "Birinci Dünya Savaşı'nı fiilen tetikleyen 1914 yılındaki suikast Saraybosna'da kime yönelik gerçekleştirilmiştir?",
+    "Arşidük Franz Ferdinand",
+    [
+      "II. Wilhelm",
+      "Çar II. Nikolay",
+      "Woodrow Wilson"
+    ]
+  ],
+  [
+    "Dijital ekranlarda görüntü kalitesini etkileyen birim başına düşen piksel yoğunluğu kavramı hangisidir?",
+    "PPI (Pixels Per Inch)",
+    [
+      "RPM",
+      "Mbps",
+      "kWh"
+    ]
+  ],
+  [
+    "1915 yılında Çanakkale Cephesi'nde Anafartalar Grup Komutanı olarak görev yapan ve askeri başarısıyla öne çıkan komutan kimdir?",
+    "Mustafa Kemal Paşa",
+    [
+      "Enver Paşa",
+      "Cemal Paşa",
+      "Kazım Karabekir"
+    ]
+  ],
+  [
+    "log₂(32) ifadesinin değeri kaçtır?",
+    "5",
+    [
+      "4",
+      "6",
+      "16"
+    ]
+  ],
+  [
+    "Bir dikdörtgenin çevresi 36 cm ve uzun kenarı kısa kenarının 2 katı ise alanı kaç cm²'dir?",
+    "72 cm²",
+    [
+      "64 cm²",
+      "81 cm²",
+      "54 cm²"
+    ]
+  ],
+  [
+    "1337-1453 yılları arasında İngiltere ve Fransa krallıkları arasında geçen uzun süreli çatışmalar dizisi nasıl adlandırılır?",
+    "Yüz Yıl Savaşları",
+    [
+      "Otuz Yıl Savaşları",
+      "Yedi Yıl Savaşları",
+      "Kırım Savaşı"
+    ]
+  ],
+  [
+    "Merkez bankalarının para arzını ve faiz oranlarını düzenleyerek fiyat istikrarını gözetmeye yönelik politikası nedir?",
+    "Para politikası",
+    [
+      "Maliye politikası",
+      "Ticaret kotası",
+      "Gümrük tarifesi"
+    ]
+  ],
+  [
+    "Son giren ilk çıkar (LIFO) mantığıyla çalışan temel veri yapısı hangisidir?",
+    "Stack (Yığın)",
+    [
+      "Queue (Kuyruk)",
+      "Graph (Çizge)",
+      "Tree (Ağaç)"
+    ]
+  ],
+  [
+    "Yeni Zelanda'daki Maori kültürüyle bilinen geleneksel törensel dans hangisidir?",
+    "Haka",
+    [
+      "Sirtaki",
+      "Flamenco",
+      "Ballet"
+    ]
+  ],
+  [
+    "Türkiye'nin en yüksek dağı hangisidir?",
+    "Ağrı Dağı",
+    [
+      "Erciyes",
+      "Uludağ",
+      "Kaçkar"
+    ]
+  ],
+  [
+    "Kemik ve diş sağlığında yapı taşı olarak öne çıkan temel minerallerden biri hangisidir?",
+    "Kalsiyum (veya fosfor)",
+    [
+      "Sodyum klorür",
+      "Kükürt",
+      "Argon"
+    ]
+  ],
+  [
+    "1774 yılında Osmanlı Devleti ile Rusya arasında imzalanan ve Kırım'ın bağımsızlığına giden süreci başlatan antlaşma hangisidir?",
+    "Küçük Kaynarca Antlaşması",
+    [
+      "Zitvatorok Antlaşması",
+      "Vasvar Antlaşması",
+      "Prut Antlaşması"
+    ]
+  ],
+  [
+    "Mikroorganizmalara ve yabancı maddelere karşı savunmada görev alan kan hücreleri hangileridir?",
+    "Akyuvarlar (Lökositler)",
+    [
+      "Alyuvarlar",
+      "Trombositler",
+      "Osteositler"
+    ]
+  ],
+  [
+    "Ses hızı normal koşullarda havada yaklaşık saniyede kaç metredir?",
+    "Yaklaşık 340 m/s",
+    [
+      "Yaklaşık 300.000 km/s",
+      "Yaklaşık 10 m/s",
+      "Yaklaşık 5.000 m/s"
+    ]
+  ],
+  [
+    "Bir dik üçgende hipotenüs 13 cm ve dik kenarlardan biri 5 cm ise diğer dik kenar kaç cm'dir?",
+    "12 cm",
+    [
+      "8 cm",
+      "10 cm",
+      "11 cm"
+    ]
+  ],
+  [
+    "Sofrada kullanılan yemek tuzunun kimyasal formülü nedir?",
+    "NaCl",
+    [
+      "H2O",
+      "CO2",
+      "CH4"
+    ]
+  ],
+  [
+    "Karada yaşayan en hızlı memeli olarak bilinen kedi türü hangisidir?",
+    "Çita",
+    [
+      "Aslan",
+      "Jaguar",
+      "Pars"
+    ]
+  ],
+  [
+    "Bazı kertenkele türlerinin yırtıcılardan kaçarken kuyruklarını koparıp bırakabilme savunma mekanizmasına ne ad verilir?",
+    "Ototomi (Kuyruk bırakma)",
+    [
+      "Hibernasyon",
+      "Estivasyon",
+      "Mimikri"
+    ]
+  ],
+  [
+    "Dijital ses veya video sinyallerinin bozulmadan veya kayıplı olarak iletilebilmesi için sıkıştırılıp açılmasını sağlayan algoritmaya ne denir?",
+    "Codec",
+    [
+      "Driver",
+      "Firewall",
+      "Router"
+    ]
+  ],
+  [
+    "Anahtar-değer eşleşmelerini ortalama O(1) zamanda erişilebilir kılan veri yapısı hangisidir?",
+    "Hash Table (Karma tablo)",
+    [
+      "Tek yönlü bağlı liste",
+      "Düz metin dosyası",
+      "Sırasız yığın"
+    ]
+  ],
+  [
+    "Görüntüde renklerin gerçek ışık koşullarına uygun, doğal tonlarda görünmesi için yapılan ayar nedir?",
+    "Beyaz dengesi (White Balance)",
+    [
+      "Enstantane",
+      "Diyafram",
+      "Zoom"
+    ]
+  ],
+  [
+    "Dünyada hem Asya hem Avrupa kıtasında toprağı bulunmayan ancak Karadeniz'de kıyısı olan ve Kafkasya'nın batısında yer alan ülke hangisidir?",
+    "Gürcistan",
+    [
+      "Türkiye",
+      "Rusya",
+      "Kazakistan"
+    ]
+  ],
+  [
+    "Dünyanın en büyük mercan resifi sistemi olan ve Avustralya açıklarında bulunan yapı hangisidir?",
+    "Büyük Set Resifi",
+    [
+      "Galapagos Takımadaları",
+      "Azor Adaları",
+      "Maldivler"
+    ]
+  ],
+  [
+    "pH değeri 7'nin üstünde olan sulu çözeltiler genel olarak nasıl sınıflandırılır?",
+    "Bazik (alkali)",
+    [
+      "Asidik",
+      "Nötr",
+      "Saf"
+    ]
+  ],
+  [
+    "Bir uygulamanın işlevlerini, giriş/çıkışlarını ve davranışını otomatik olarak doğrulamak için yazılan küçük kod parçalarına ne denir?",
+    "Birim test (Unit test)",
+    [
+      "Duvar kağıdı",
+      "Ekran koruyucu",
+      "Tema"
+    ]
+  ],
+  [
+    "Gece gökyüzünde Güney Yarım Küre'de görülebilen ve komşu cüce galaksiler olarak bilinen yapılar hangileridir?",
+    "Macellan Bulutları",
+    [
+      "Orion Bulutsusu",
+      "Yengeç Bulutsusu",
+      "At Başı Bulutsusu"
+    ]
+  ],
+  [
+    "Türkçede isimlerin yerini tutan sözcük türü hangisidir?",
+    "Zamir (Adıl)",
+    [
+      "Sıfat (Ön ad)",
+      "Zarf (Belirteç)",
+      "Edat"
+    ]
+  ],
+  [
+    "Dik kenar uzunlukları 6 cm ve 8 cm olan bir dik üçgenin hipotenüsü kaç cm'dir?",
+    "10 cm",
+    [
+      "12 cm",
+      "14 cm",
+      "9 cm"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'Pb' simgesiyle gösterilen element hangisidir?",
+    "Kurşun",
+    [
+      "Fosfor",
+      "Platin",
+      "Potasyum"
+    ]
+  ],
+  [
+    "Mimari yapılarda üst örtüyü oluşturan ve yarım küre biçimindeki yapı elemanı hangisidir?",
+    "Kubbe",
+    [
+      "Kemer",
+      "Sütun",
+      "Payanda"
+    ]
+  ],
+  [
+    "Hem suda hem karada yaşayabilen, larvaları genellikle solungaçla yetişkinleri akciğer ve deri solunumuyla nefes alabilen omurgalı sınıfı hangisidir?",
+    "Amfibiler (İki yaşamlılar)",
+    [
+      "Sürüngenler",
+      "Kemikli balıklar",
+      "Kabuklular"
+    ]
+  ],
+  [
+    "Olimpiyat oyunlarında beş kıtayı simgeleyen iç içe geçmiş halkaların renkleri arasında hangisi bulunmaz?",
+    "Pembe",
+    [
+      "Mavi",
+      "Sarı",
+      "Siyah"
+    ]
+  ],
+  [
+    "Bir donanım parçasının işletim sistemiyle iletişim kurmasını sağlayan yazılıma ne ad verilir?",
+    "Sürücü (Driver)",
+    [
+      "Firmware",
+      "Tarayıcı",
+      "Eklenti"
+    ]
+  ],
+  [
+    "HTML belgelerinde sayfa içeriğinin yapısını ve elemanlarını tanımlamak için kullanılan temel kavram nedir?",
+    "Etiket (Tag)",
+    [
+      "Stil sayfası",
+      "Sorgu dili",
+      "Derleyici"
+    ]
+  ],
+  [
+    "Güneş sisteminde keşfi matematiksel hesaplamalarla öngörülen gezegen hangisidir?",
+    "Neptün",
+    [
+      "Uranüs",
+      "Mars",
+      "Venüs"
+    ]
+  ],
+  [
+    "E-posta göndermek için kullanılan standart internet protokolü hangisidir?",
+    "SMTP",
+    [
+      "HTML",
+      "CSS",
+      "SQL"
+    ]
+  ],
+  [
+    "Güneş'ten gelen yüklü parçacıkların Dünya manyetik alanı ve atmosferiyle etkileşimi sonucu oluşan ışık olayına ne denir?",
+    "Aurora (Kutup ışıkları)",
+    [
+      "Serap",
+      "Gökkuşağı",
+      "Haleler"
+    ]
+  ],
+  [
+    "Japonya'nın başkenti neresidir?",
+    "Tokyo",
+    [
+      "Kyoto",
+      "Osaka",
+      "Seul"
+    ]
+  ],
+  [
+    "Veri paketlerinin hedefine giderken hangi ağ düğümlerinden geçtiğini izlemek için kullanılan araç hangisidir?",
+    "traceroute / tracert",
+    [
+      "paint",
+      "calc",
+      "taskmgr"
+    ]
+  ],
+  [
+    "Uzak bir sunucuya ağ üzerinden şifreli komut satırı bağlantısı kurmak için kullanılan protokol hangisidir?",
+    "SSH",
+    [
+      "Telnet",
+      "HTTP",
+      "ARP"
+    ]
+  ],
+  [
+    "Web üzerinden veri isteklerinde kaynak oluşturmak için yaygın kullanılan HTTP metodu hangisidir?",
+    "POST",
+    [
+      "MKDIR",
+      "CHMOD",
+      "PING"
+    ]
+  ],
+  [
+    "Yazılım projelerinde gereksinimleri ve işleri kısa iterasyonlar (sprintler) halinde planlayıp teslim etmeye odaklanan yaklaşım hangisidir?",
+    "Çevik (Agile) geliştirme",
+    [
+      "Optik okuma",
+      "Disk bölme",
+      "Ses kaydı"
+    ]
+  ],
+  [
+    "Dilbilimde bir dildeki en küçük anlam ayırt edici ses birimine ne ad verilir?",
+    "Fonem (Sesbirim)",
+    [
+      "Morfem (Biçimbirim)",
+      "Sentaks",
+      "Semantik"
+    ]
+  ],
+  [
+    "12 ve 18 sayılarının EKOK'u kaçtır?",
+    "36",
+    [
+      "6",
+      "72",
+      "24"
+    ]
+  ],
+  [
+    "Kuzey Amerika'da yer alan ve ABD ile Kanada sınırında bulunan Büyük Göller'den (Great Lakes) biri hangisidir?",
+    "Superior Gölü",
+    [
+      "Baykal Gölü",
+      "Tuz Gölü",
+      "Victoria Gölü"
+    ]
+  ],
+  [
+    "İnternet tarayıcılarında bağlantıyı TLS/SSL ile şifreleyen protokol hangisidir?",
+    "HTTPS",
+    [
+      "HTTP",
+      "FTP",
+      "SMTP"
+    ]
+  ],
+  [
+    "Standart bir yıl 365 gün iken, artık yıllarda şubat ayı kaç gün çeker?",
+    "29 gün",
+    [
+      "28 gün",
+      "30 gün",
+      "31 gün"
+    ]
+  ],
+  [
+    "Havaalanlarında ve tıpta iç yapı görüntülemede kullanılan yüksek enerjili ışınım hangisidir?",
+    "X-ışını",
+    [
+      "Kızılötesi",
+      "Radyo dalgası",
+      "Görünür ışık"
+    ]
+  ],
+  [
+    "Video görüntülerinde saniyede gösterilen kare sayısını ifade eden kısaltma hangisidir?",
+    "FPS (Frames Per Second)",
+    [
+      "DPI",
+      "Mbps",
+      "GB"
+    ]
+  ],
+  [
+    "Mobil işletim sistemlerinde Android uygulamalarının yaygın paket uzantısı hangisidir?",
+    "APK",
+    [
+      "EXE",
+      "DMG",
+      "MSI"
+    ]
+  ],
+  [
+    "İnsanlarda kalıtsal bilginin saklandığı molekül hangisidir?",
+    "DNA",
+    [
+      "RNA",
+      "ATP",
+      "Glikojen"
+    ]
+  ],
+  [
+    "Tiyatroda oyuncuların sahnede doğaçlama veya metne bağlı olarak canlandırdıkları kurgusal kişilere ne ad verilir?",
+    "Karakter / rol",
+    [
+      "Sahne ışığı",
+      "Kulise",
+      "Perde"
+    ]
+  ],
+  [
+    "Kullanıcı adı ve parolaya ek olarak ikinci bir doğrulama adımı (kod, biyometri veya anahtar) gerektiren güvenlik yöntemi nedir?",
+    "İki faktörlü kimlik doğrulama (2FA)",
+    [
+      "Açık oturum",
+      "Otomatik doldurma",
+      "Gizli sekme"
+    ]
+  ],
+  [
+    "Katı bir maddenin sıvı hale geçmeden doğrudan gaz hale geçmesine ne ad verilir?",
+    "Süblimleşme",
+    [
+      "Donma",
+      "Yoğunlaşma",
+      "Kırağılaşma"
+    ]
+  ],
+  [
+    "Sözün tam tersi bir anlamı kinayeli veya alaycı biçimde kastetme sanatına ne ad verilir?",
+    "Tariz",
+    [
+      "Teşbih",
+      "Hüsn-i talil",
+      "İrsal-i mesel"
+    ]
+  ],
+  [
+    "Yunan mitolojisinde bilgelik ve strateji tanrıçası olarak anılan figür kimdir?",
+    "Athena",
+    [
+      "Hera",
+      "Demeter",
+      "Hestia"
+    ]
+  ],
+  [
+    "Osmanlı Devleti'nde merkez ile taşra arasındaki idari bağları güçlendiren ve tımar sisteminin temel dayanaklarından biri olan askeri sınıf hangisidir?",
+    "Sipahiler",
+    [
+      "Yeniçeriler",
+      "Akıncılar",
+      "Azaplar"
+    ]
+  ],
+  [
+    "İnternet üzerinden gönderilen verilerin yetkisiz kişilerce okunmasını zorlaştıran uçtan uca veya aktarım şifreleme yöntemine ne denir?",
+    "Şifreleme (Encryption)",
+    [
+      "Önbellekleme",
+      "İndeksleme",
+      "Kırpma"
+    ]
+  ],
+  [
+    "Web tarayıcılarında bir sayfanın sunucudan ilk kez veya yeniden yüklenirken statik dosyaların tekrar indirilmesini önleyen mekanizma nedir?",
+    "HTTP önbellekleme (Caching)",
+    [
+      "BIOS güncellemesi",
+      "Ses yükseltme",
+      "Piksel kalibrasyonu"
+    ]
+  ],
+  [
+    "1176 yılında Bizans İmparatorluğu ile Anadolu Selçuklu Devleti arasında yapılan ve Anadolu'nun Türk yurdu olarak kesinleşmesinde önemli sayılan savaş hangisidir?",
+    "Miryokefalon Savaşı",
+    [
+      "Kösedağ Savaşı",
+      "Pasinler Savaşı",
+      "Katvan Savaşı"
+    ]
+  ],
+  [
+    "Suyun normal atmosfer basıncında kaynama noktası santigrat ve Fahrenheit ölçeklerinde yaklaşık kaç derecedir?",
+    "100 °C ve 212 °F",
+    [
+      "0 °C ve 32 °F",
+      "50 °C ve 100 °F",
+      "80 °C ve 180 °F"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'Hg' simgesiyle gösterilen element hangisidir?",
+    "Cıva",
+    [
+      "Helyum",
+      "Hafniyum",
+      "Holmiyum"
+    ]
+  ],
+  [
+    "Ses kalitesinde birim zamanda alınan örnek sayısını ifade eden kavram hangisidir?",
+    "Örnekleme hızı (Sample rate, ör. 44,1 kHz)",
+    [
+      "Çözünürlük (dpi)",
+      "En boy oranı",
+      "Kare hızı"
+    ]
+  ],
+  [
+    "Stratosferde Güneş'ten gelen zararlı morötesi ışınların bir kısmını tutan gaz hangisidir?",
+    "Ozon (O3)",
+    [
+      "Metan",
+      "Helyum",
+      "Argon"
+    ]
+  ],
+  [
+    "Havadaki nem oranını ölçmek için kullanılan cihaz hangisidir?",
+    "Higrometre",
+    [
+      "Barometre",
+      "Kronometre",
+      "Sekstant"
+    ]
+  ],
+  [
+    "Fiillerin, fiilimsilerin veya sıfatların anlamını zaman, yer, yön, durum veya miktar bakımından tamamlayan sözcük türü hangisidir?",
+    "Zarf (Belirteç)",
+    [
+      "İsim",
+      "Zamir",
+      "Ünlem"
+    ]
+  ],
+  [
+    "Deniz kaplumbağalarının yuvalama döneminde genellikle nerede yumurta bıraktıkları bilinir?",
+    "Kumsallarda kazdıkları çukurlara",
+    [
+      "Açık okyanus yüzeyine",
+      "Ağaç kovuklarına",
+      "Buzulların altına"
+    ]
+  ],
+  [
+    "İnternette bir sunucunun yanıt verme süresini ve erişilebilirliğini test etmek için kullanılan temel komut/araç hangisidir?",
+    "ping",
+    [
+      "format",
+      "mkdir",
+      "chmod"
+    ]
+  ],
+  [
+    "Geleneksel Türk sanatlarından biri olan ve yoğunlaştırılmış su yüzeyinde boyaların fırçalarla damlatılıp şekillendirilmesiyle kağıda aktarılan sanat hangisidir?",
+    "Ebru",
+    [
+      "Hattatlık",
+      "Çinicilik",
+      "Minyatür"
+    ]
+  ],
+  [
+    "Hindistan'ın Agra kentinde bulunan beyaz mermer anıt mezar hangisidir?",
+    "Tac Mahal",
+    [
+      "Qutub Minar",
+      "Hawa Mahal",
+      "Red Fort"
+    ]
+  ],
+  [
+    "Sensörler, cihazlar ve ağ bağlantısı üzerinden fiziksel nesnelerin veri toplayıp paylaşabildiği teknoloji ekosistemi hangisidir?",
+    "Nesnelerin İnterneti (IoT)",
+    [
+      "Optik disk",
+      "Manyetik bant",
+      "Termal yazıcı"
+    ]
+  ],
+  [
+    "Veritabanı işlemlerinde 'tümü gerçekleşir ya da hiçbiri gerçekleşmez' bütünlüğünü sağlayan özelliğe ne denir?",
+    "Atomiklik (Atomicity)",
+    [
+      "Sıkıştırma",
+      "Önbellekleme",
+      "Kopyalama"
+    ]
+  ],
+  [
+    "İç açıları oranları 2 : 3 : 4 olan bir üçgenin en büyük iç açısı kaç derecedir?",
+    "80°",
+    [
+      "60°",
+      "90°",
+      "100°"
+    ]
+  ],
+  [
+    "Antik Yunan felsefesinde 'hareketin imkansızlığını' göstermek için Aşil ve Kaplumbağa paradoksunu ortaya atan düşünür kimdir?",
+    "Zenon (Elealı Zenon)",
+    [
+      "Anaksimandros",
+      "Herakleitos",
+      "Protagoras"
+    ]
+  ],
+  [
+    "Bir ülkenin başka ülkelerden mal ve hizmet almasına ne ad verilir?",
+    "İthalat",
+    [
+      "İhracat",
+      "Stok",
+      "Üretim"
+    ]
+  ],
+  [
+    "Bilgisayar ağlarında alan adlarını IP adreslerine çeviren sistem hangisidir?",
+    "DNS",
+    [
+      "FTP",
+      "USB",
+      "BIOS"
+    ]
+  ],
+  [
+    "Müzik tarihinde 'Senfoni' genellikle hangi topluluk için yazılan çok bölümlü büyük orkestra eseridir?",
+    "Senfoni orkestrası",
+    [
+      "Solo flüt",
+      "Vokal ikili",
+      "A capella koro"
+    ]
+  ],
+  [
+    "Doğal gazın ana bileşeni olan hidrokarbon hangisidir?",
+    "Metan (CH4)",
+    [
+      "Ozon (O3)",
+      "Amonyak (NH3)",
+      "Sülfürik asit"
+    ]
+  ],
+  [
+    "Müzikte 'Picardy üçlüsü' (Tierce de Picardie), minör tondaki bir eserin veya bölümün son akorunda yapılan hangi değişimdir?",
+    "Üçlünün majöre yükseltilmesi",
+    [
+      "Tempo hızlandırması",
+      "Tam ses düşürme",
+      "Çalgı değiştirme"
+    ]
+  ],
+  [
+    "Frekansın SI birimi nedir?",
+    "Hertz (Hz)",
+    [
+      "Joule (J)",
+      "Pascal (Pa)",
+      "Newton (N)"
+    ]
+  ],
+  [
+    "Elektrik potansiyel farkının (gerilimin) birimi nedir?",
+    "Volt (V)",
+    [
+      "Amper (A)",
+      "Watt (W)",
+      "Joule (J)"
+    ]
+  ],
+  [
+    "Kızıl Gezegen olarak bilinen gezegen hangisidir?",
+    "Mars",
+    [
+      "Venüs",
+      "Merkür",
+      "Uranüs"
+    ]
+  ],
+  [
+    "Git'te farklı bir özellik veya düzeltme üzerinde paralel çalışmak için oluşturulan ayrı geliştirme hattına ne denir?",
+    "Branch (Dal)",
+    [
+      "Tag",
+      "Stash",
+      "Diff"
+    ]
+  ],
+  [
+    "Bir web sitesinin arama motorlarında görünürlüğünü ve sıralamasını iyileştirmeye yönelik çalışmalara ne ad verilir?",
+    "SEO (Search Engine Optimization)",
+    [
+      "RAM",
+      "GPU",
+      "USB"
+    ]
+  ],
+  [
+    "Peru'da And Dağları'nda yer alan İnka uygarlığıyla anılan antik yerleşim hangisidir?",
+    "Machu Picchu",
+    [
+      "Chichen Itza",
+      "Pompeii",
+      "Petra"
+    ]
+  ],
+  [
+    "Yayların uzama veya sıkışma miktarının uygulanan kuvvetle orantılı olduğunu ifade eden temel yasa hangisidir?",
+    "Hooke yasası",
+    [
+      "Boyle yasası",
+      "Faraday yasası",
+      "Kepler yasası"
+    ]
+  ],
+  [
+    "Türkiye'nin başkenti neresidir?",
+    "Ankara",
+    [
+      "İstanbul",
+      "İzmir",
+      "Bursa"
+    ]
+  ],
+  [
+    "1402 yılında Timur ile Yıldırım Bayezid arasında gerçekleşen ve Osmanlı Devleti'nde Fetret Devri'ne yol açan savaş hangisidir?",
+    "Ankara Savaşı",
+    [
+      "Niğbolu Savaşı",
+      "Varna Savaşı",
+      "Çaldıran Savaşı"
+    ]
+  ],
+  [
+    "Halkalarıyla ünlü gezegen hangisidir?",
+    "Satürn",
+    [
+      "Neptün",
+      "Merkür",
+      "Mars"
+    ]
+  ],
+  [
+    "Metin karakterlerini sayısal değerlerle eşleştiren temel karakter kodlama standardı hangisidir?",
+    "ASCII",
+    [
+      "JSON",
+      "PNG",
+      "MP4"
+    ]
+  ],
+  [
+    "Kan şekerini düzenlemede rol oynayan insülin hormonunu salgılayan bez hangisidir?",
+    "Pankreas",
+    [
+      "Tiroid",
+      "Hipofiz",
+      "Böbrek üstü bezi"
+    ]
+  ],
+  [
+    "Yıldızların kütleçekimiyle çöktüğünde ışığın dahi kaçamadığı yoğun bölgeye ne ad verilir?",
+    "Kara delik",
+    [
+      "Beyaz cüce",
+      "Kahverengi cüce",
+      "Bulutsu"
+    ]
+  ],
+  [
+    "Biyokimyada glikoliz yolunun sitoplazmada gerçekleşen ilk adımında glukozu glukoz-6-fosfata dönüştüren ve ATP tüketen enzim hangisidir?",
+    "Heksokinaz",
+    [
+      "DNA polimeraz",
+      "Pepsin",
+      "Catalaz"
+    ]
+  ],
+  [
+    "1861-1865 yılları arasında Amerika Birleşik Devletleri'nde Birlik ile Konfedere Devletler arasında yaşanan savaş hangisidir?",
+    "Amerikan İç Savaşı",
+    [
+      "Amerikan Bağımsızlık Savaşı",
+      "Meksika-ABD Savaşı",
+      "İspanyol-Amerikan Savaşı"
+    ]
+  ],
+  [
+    "Bir koninin taban yarıçapı 6 cm ve yüksekliği 5 cm ise hacmi kaç cm³'tür (π alınız)?",
+    "60π cm³",
+    [
+      "180π cm³",
+      "30π cm³",
+      "120π cm³"
+    ]
+  ],
+  [
+    "Bal arılarının çiçek kaynağının yönünü ve mesafesini kovandakilere aktarmak için yaptığı hareket nedir?",
+    "Kuyruk sallama dansı",
+    [
+      "Kanat çırpma sinyali",
+      "Bal bırakma",
+      "Petek kırma"
+    ]
+  ],
+  [
+    "Haritalarda eş yükselti eğrilerine coğrafyada ne ad verilir?",
+    "İzohips",
+    [
+      "Paralel",
+      "Meridyen",
+      "Ekvator"
+    ]
+  ],
+  [
+    "1789 yılında başlayan ve mutlak monarşiye, feodal ayrıcalıklara son vererek ulus egemenliği ile yurttaşlık kavramlarını güçlendiren olay hangisidir?",
+    "Fransız İhtilali",
+    [
+      "İngiliz Sanayi Devrimi",
+      "Amerikan Bağımsızlık Savaşı",
+      "Rus Devrimi"
+    ]
+  ],
+  [
+    "Genel fiyat düzeyinin sürekli ve belirgin şekilde yükselmesi ekonomik durumu nasıl adlandırılır?",
+    "Enflasyon",
+    [
+      "Deflasyon",
+      "Stagnasyon",
+      "Likidite"
+    ]
+  ],
+  [
+    "Uzak bir Git deposundaki güncel değişiklikleri yerel depoya indirip mevcut dal ile birleştiren komut hangisidir?",
+    "git pull",
+    [
+      "git burn",
+      "git halt",
+      "git zip"
+    ]
+  ],
+  [
+    "Kutup ayılarının derisinin altında ve kürkünün altında hangi renk yapı bulunur?",
+    "Siyah deri ve saydam/içi boş kıllar",
+    [
+      "Pembe deri ve beyaz kıllar",
+      "Mavi deri ve gri kıllar",
+      "Kahverengi deri ve sarı kıllar"
+    ]
+  ],
+  [
+    "Bir ağda cihazlara dinamik olarak IP adresi atayan protokol hangisidir?",
+    "DHCP",
+    [
+      "FTP",
+      "SSH",
+      "SMTP"
+    ]
+  ],
+  [
+    "Yerel ağdaki bir IP adresine karşılık gelen donanım MAC adresini çözümleyen ağ protokolü hangisidir?",
+    "ARP",
+    [
+      "DNS",
+      "IMAP",
+      "POP3"
+    ]
+  ],
+  [
+    "Denizlerde Ay ve Güneş'in çekim etkisiyle su seviyesinin düzenli yükselip alçalmasına ne denir?",
+    "Gelgit",
+    [
+      "Tsunami",
+      "Akıntı",
+      "Dalga kırılması"
+    ]
+  ],
+  [
+    "Birden fazla fiziksel diskin performans, yedeklilik veya kapasite amacıyla birlikte yapılandırılmasına ne ad verilir?",
+    "RAID",
+    [
+      "NFC",
+      "QR",
+      "HDMI"
+    ]
+  ],
+  [
+    "Oda sıcaklığında sıvı halde bulunan nadir metallerden biri hangisidir?",
+    "Cıva",
+    [
+      "Demir",
+      "Alüminyum",
+      "Bakır"
+    ]
+  ],
+  [
+    "Mutfaklarda yiyecekleri ısıtmak için kullanılan elektromanyetik dalga türü hangisidir?",
+    "Mikrodalga",
+    [
+      "Gama ışını",
+      "X-ışını",
+      "Kozmik ışın"
+    ]
+  ],
+  [
+    "1776 yılında yayımlanan ve On Üç Koloni'nin Büyük Britanya'dan bağımsızlığını ilan eden metin hangisidir?",
+    "Bağımsızlık Bildirgesi",
+    [
+      "Magna Carta",
+      "Versay Antlaşması",
+      "Atlantik Bildirgesi"
+    ]
+  ],
+  [
+    "Osmanlı tarihinde 1839'da ilan edilen ve Tanzimat Dönemi'ni başlatan ferman hangisidir?",
+    "Gülhane Hatt-ı Hümayunu (Tanzimat Fermanı)",
+    [
+      "Sened-i İttifak",
+      "Mecelle",
+      "Kanun-ı Esasi"
+    ]
+  ],
+  [
+    "Atmosfere giren gök cisimlerinin sürtünmeyle yanarak oluşturduğu ışık izine ne ad verilir?",
+    "Meteor (Akan yıldız)",
+    [
+      "Asteroit",
+      "Uydu",
+      "Kometa"
+    ]
+  ],
+  [
+    "Bukalemunların gözlerinin birbirinden bağımsız olarak farklı yönlere hareket edebilmesinin sağladığı avantaj nedir?",
+    "Geniş görüş açısı ve av/tehdit takibi",
+    [
+      "Suyun altında nefes alma",
+      "Karanlıkta ses çıkarma",
+      "Hızlı yüzme"
+    ]
+  ],
+  [
+    "Radyoaktif bozunmalarda ortaya çıkan en yüksek enerjili elektromanyetik ışınım hangisidir?",
+    "Gama ışını",
+    [
+      "Mikrodalga",
+      "Kızılötesi",
+      "Morötesi"
+    ]
+  ],
+  [
+    "Küçük renkli cam, taş veya seramik parçalarının bir araya getirilmesiyle oluşturulan yüzey süsleme sanatı hangisidir?",
+    "Mozaik",
+    [
+      "Ağaç oymacılığı",
+      "Bakır işleme",
+      "Dokuma"
+    ]
+  ],
+  [
+    "İki noktasal elektrik yükü arasındaki elektriksel kuvvetin, yüklerin çarpımıyla doğru ve aralarındaki mesafenin karesiyle ters orantılı olduğunu belirten yasa nedir?",
+    "Coulomb yasası",
+    [
+      "Ohm yasası",
+      "Joule yasası",
+      "Kepler yasası"
+    ]
+  ],
+  [
+    "Portekiz'in hüzünlü ve duygusal geleneksel müzik türü hangisidir?",
+    "Fado",
+    [
+      "Samba",
+      "Tango",
+      "Bluegrass"
+    ]
+  ],
+  [
+    "Türk tasavvuf ve klasik müziğinde kamıştan yapılan üflemeli çalgı hangisidir?",
+    "Ney",
+    [
+      "Kemençe",
+      "Darbuka",
+      "Santur"
+    ]
+  ],
+  [
+    "1929 yılında New York Borsası'nda başlayan ve küresel çapta ekonomik daralmaya yol açan kriz hangisidir?",
+    "Büyük Buhran",
+    [
+      "1973 Petrol Krizi",
+      "2008 Finans Krizi",
+      "Asya Krizi"
+    ]
+  ],
+  [
+    "İnsan vücudunda safra sıvısını üreten organ hangisidir?",
+    "Karaciğer",
+    [
+      "Mide",
+      "Dalak",
+      "Safra kesesi"
+    ]
+  ],
+  [
+    "İspanya'nın başkenti neresidir?",
+    "Madrid",
+    [
+      "Barselona",
+      "Sevilla",
+      "Valencia"
+    ]
+  ],
+  [
+    "Veri yapılarında 'amortized O(1)' zaman karmaşıklığıyla sonuna eleman ekleme sunan ancak nadir durumlarda kapasite katlandığında O(n) maliyet çıkaran yapı hangisidir?",
+    "Dinamik dizi (Dynamic array / vector)",
+    [
+      "Sıralı bağlı liste",
+      "Tam ikili yığın (Min-heap)",
+      "Doğrudan adresli statik tablo"
+    ]
+  ],
+  [
+    "Animasyon sinemasında geleneksel el çizimi karelerin yerine üç boyutlu dijital modeller kullanan 'Toy Story' (1995) hangi stüdyo ile özdeşleşmiştir?",
+    "Pixar",
+    [
+      "Studio Ghibli",
+      "Aardman",
+      "DreamWorks"
+    ]
+  ],
+  [
+    "Van ve çevresinde gelişen, sulama kanalları ve kaya mezarlarıyla bilinen Doğu Anadolu uygarlığı hangisidir?",
+    "Urartular",
+    [
+      "Lidyalılar",
+      "Frigler",
+      "Babilliler"
+    ]
+  ],
+  [
+    "Mona Lisa tablosunun ressamı kimdir?",
+    "Leonardo da Vinci",
+    [
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Michelangelo"
+    ]
+  ],
+  [
+    "Kimyada aynı atom numarasına sahip olup farklı nötron sayısına sahip atom türlerine ne ad verilir?",
+    "İzotop",
+    [
+      "İzobar",
+      "İzoton",
+      "Allotrop"
+    ]
+  ],
+  [
+    "Bir eşkenar üçgenin çevresi 27 cm ise bir kenar uzunluğu kaç cm'dir?",
+    "9 cm",
+    [
+      "3 cm",
+      "6 cm",
+      "12 cm"
+    ]
+  ],
+  [
+    "Dünyanın en büyük uçabilen kuş türlerinden biri olan ve geniş kanat açıklığıyla okyanuslar üzerinde süzülen deniz kuşu hangisidir?",
+    "Albatros",
+    [
+      "Sinek kuşu",
+      "Bıldırcın",
+      "Kanarya"
+    ]
+  ],
+  [
+    "Türk edebiyatında 'Divanü Lügati't-Türk' hangi yüzyılda Kaşgarlı Mahmud tarafından kaleme alınmıştır?",
+    "11. yüzyıl",
+    [
+      "8. yüzyıl",
+      "15. yüzyıl",
+      "19. yüzyıl"
+    ]
+  ],
+  [
+    "Flask tabanlı bir Python uygulamasında Python paket bağımlılıklarını listelemek için yaygın kullanılan dosya hangisidir?",
+    "requirements.txt",
+    [
+      "index.html",
+      "style.css",
+      "readme.md"
+    ]
+  ],
+  [
+    "1908 yılında II. Meşrutiyet'in ilanıyla birlikte Kanun-ı Esasi'de yapılan değişikliklerde hükümetin padişaha değil Meclis'e karşı sorumlu hale gelmesini sağlayan adım nedir?",
+    "1909 Kanun-ı Esasi değişiklikleri",
+    [
+      "Sened-i İttifak",
+      "Divan-ı Hümayun kaldırılması",
+      "Enderun açılması"
+    ]
+  ],
+  [
+    "Hekimlerin kalp ve akciğer seslerini dinlemek için kullandıkları alet hangisidir?",
+    "Stetoskop",
+    [
+      "Tansiyon aleti",
+      "Oftalmoskop",
+      "Otoskop"
+    ]
+  ],
+  [
+    "İşlemci (CPU) ile ana bellek (RAM) arasında yer alan ve sık kullanılan verilere çok hızlı erişim sağlayan bellek birimi hangisidir?",
+    "Cache bellek (Önbellek)",
+    [
+      "ROM",
+      "Optik disk",
+      "Harici kart"
+    ]
+  ],
+  [
+    "Japonya'nın geleneksel tiyatro türlerinden biri olan ve maskeler/stilize hareketlerle bilinen sanat formu hangisidir?",
+    "Noh (veya Kabuki)",
+    [
+      "Flamenco",
+      "Tango",
+      "Salsa"
+    ]
+  ],
+  [
+    "Farklı kağıt, kumaş, fotoğraf veya nesne parçalarının bir yüzeye yapıştırılmasıyla oluşturulan sanat tekniği nedir?",
+    "Kolaj",
+    [
+      "Heykel",
+      "Seramik",
+      "Ebru"
+    ]
+  ],
+  [
+    "Bir açıortay, 74°'lik bir açıyı kaç derecelik iki eş açıya böler?",
+    "37°",
+    [
+      "36°",
+      "38°",
+      "148°"
+    ]
+  ],
+  [
+    "Rüzgar hızını ölçmek için kullanılan meteoroloji aleti hangisidir?",
+    "Anemometre",
+    [
+      "Barometre",
+      "Higrometre",
+      "Sismograf"
+    ]
+  ],
+  [
+    "Elektromanyetik spektrumda görünür ışığın kırmızı ucundan daha uzun dalga boyuna sahip ışınım hangisidir?",
+    "Kızılötesi",
+    [
+      "Morötesi (UV)",
+      "X-ışını",
+      "Gama ışını"
+    ]
+  ],
+  [
+    "İki sütun veya duvar arasında açıklık geçmek için kullanılan eğrisel mimari yapı elemanı hangisidir?",
+    "Kemer",
+    [
+      "Temel",
+      "Döşeme",
+      "Süpürgelik"
+    ]
+  ],
+  [
+    "Bilgisayar biliminde 'Deadlock' (kilitlenme) durumunun klasik dört Coffman koşulundan biri hangisidir?",
+    "Karşılıklı dışlama (Mutual exclusion)",
+    [
+      "Sabit bellek tahsisi",
+      "Çift çekirdek kullanımı",
+      "Önbellek isabeti"
+    ]
+  ],
+  [
+    "Orta kulakta yer alan ve ses titreşimlerini ileten üç küçük kemik hangileridir?",
+    "Çekiç, örs ve üzengi",
+    [
+      "Kaval, uyluk ve pazı",
+      "Köprücük, kürek ve kaburga",
+      "Kafatası, omurga ve leğen"
+    ]
+  ],
+  [
+    "Kütle ile ağırlık arasındaki temel fiziksel fark nedir?",
+    "Kütle madde miktarıdır, ağırlık kütleçekim kuvvetidir",
+    [
+      "Ağırlık her yerde aynıdır, kütle değişir",
+      "Kütle Newton ile ölçülür, ağırlık kilogram ile",
+      "İkisi tamamen aynı büyüklüktür"
+    ]
+  ],
+  [
+    "19. yüzyılın ikinci yarısında Japonya'yı hızla modernleştiren ve sanayileştiren dönem hangisidir?",
+    "Meiji Restorasyonu",
+    [
+      "Edo Kapanması",
+      "Shogunluk Çağı",
+      "Taisho Dönemi"
+    ]
+  ],
+  [
+    "Web sayfalarının yazı tipi, renk, kenar boşluğu ve yerleşim gibi görsel biçimlendirmesini sağlayan dil hangisidir?",
+    "CSS",
+    [
+      "SQL",
+      "C++",
+      "Bash"
+    ]
+  ],
+  [
+    "İkinci Dünya Savaşı'nda Avrupa cephesinde Müttefiklerin normandiya sahillerine çıkardığı büyük çıkarma harekatı hangisidir?",
+    "Normandiya Çıkarması (D-Day)",
+    [
+      "Stalingrad Muharebesi",
+      "Midway Muharebesi",
+      "Kursk Muharebesi"
+    ]
+  ],
+  [
+    "Elmas ve grafit hangi elementin allotroplarıdır?",
+    "Karbon",
+    [
+      "Silisyum",
+      "Kükürt",
+      "Fosfor"
+    ]
+  ],
+  [
+    "1856 yılında Kırım Savaşı sonrasında imzalanan ve Osmanlı Devleti'ni Avrupa devletler hukukuna dahil eden antlaşma hangisidir?",
+    "Paris Antlaşması",
+    [
+      "Berlin Antlaşması",
+      "Londra Antlaşması",
+      "Hünkar İskelesi Antlaşması"
+    ]
+  ],
+  [
+    "Safra sıvısının depolanıp yoğunlaştırıldığı kese hangisidir?",
+    "Safra kesesi",
+    [
+      "Pankreas",
+      "İnce bağırsak",
+      "Yemek borusu"
+    ]
+  ],
+  [
+    "İnsanlarda uyku-uyanıklık döngüsünün (sirkadiyen ritim) düzenlenmesinde ışıkla ilişkili olarak öne çıkan hormon hangisidir?",
+    "Melatonin",
+    [
+      "Adrenalin",
+      "İnsülin",
+      "Kortizol"
+    ]
+  ],
+  [
+    "Bir ülkenin belirli bir dönemde (genellikle bir yıl) sınırları içinde üretilen nihai mal ve hizmetlerin toplam piyasa değerini ifade eden gösterge nedir?",
+    "GSYH (Gayri Safi Yurt İçi Hasıla)",
+    [
+      "CPI",
+      "PMI",
+      "VIX"
+    ]
+  ],
+  [
+    "Bir programın çalışması sırasında oluşan hataları bulma ve giderme sürecine ne ad verilir?",
+    "Hata ayıklama",
+    [
+      "Derleme",
+      "Paketleme",
+      "Yayınlama"
+    ]
+  ],
+  [
+    "İnternet servis sağlayıcısından gelen sinyali ev/ofis ağındaki cihazların kullanabileceği formata dönüştüren cihaz hangisidir?",
+    "Modem",
+    [
+      "Mouse",
+      "Klavye",
+      "Projeksiyon"
+    ]
+  ],
+  [
+    "Arı kolonilerinde yumurtlayan tek dişi birey olarak öne çıkan ve koloninin sürekliliği için merkezi rol oynayan birey hangisidir?",
+    "Kraliçe arı",
+    [
+      "Erkek arı",
+      "İşçi arı",
+      "Larva"
+    ]
+  ],
+  [
+    "Dünyanın en yüksek şelalelerinden biri olarak bilinen ve Venezuela'da yer alan şelale hangisidir?",
+    "Angel Şelalesi",
+    [
+      "Niagara Şelalesi",
+      "Victoria Şelalesi",
+      "Iguazu Şelalesi"
+    ]
+  ],
+  [
+    "0,25 ondalık sayısının en sade kesir karşılığı hangisidir?",
+    "1/4",
+    [
+      "1/2",
+      "2/5",
+      "3/4"
+    ]
+  ],
+  [
+    "Roma İmparatorluğu'nda 'Pax Romana' (Roma Barışı) olarak adlandırılan dönemin başlangıcı genellikle hangi imparatorla ilişkilendirilir?",
+    "Augustus",
+    [
+      "Neron",
+      "Diokletianus",
+      "Justinianus"
+    ]
+  ],
+  [
+    "Güney Amerika'nın en yüksek zirvesi olarak bilinen dağ hangisidir?",
+    "Aconcagua",
+    [
+      "Fuji",
+      "Matterhorn",
+      "Denali"
+    ]
+  ],
+  [
+    "Yazılım kodunu makine koduna dönüştüren programlara ne ad verilir?",
+    "Derleyici (Compiler)",
+    [
+      "Tarayıcı",
+      "Metin düzenleyici",
+      "Paketleyici"
+    ]
+  ],
+  [
+    "x + y = 9 ve x · y = 20 ise x² + y² değeri kaçtır?",
+    "41",
+    [
+      "61",
+      "81",
+      "29"
+    ]
+  ],
+  [
+    "Bir şirketin dönem karından ortaklarına nakit veya hisse senedi olarak dağıttığı paya ne ad verilir?",
+    "Temettü (Kar payı)",
+    [
+      "Faiz",
+      "Komisyon",
+      "Aidat"
+    ]
+  ],
+  [
+    "Güneş ışığının cilde temasıyla sentezlenmesinde rol oynayan vitamin hangisidir?",
+    "D vitamini",
+    [
+      "B12 vitamini",
+      "K vitamini",
+      "C vitamini"
+    ]
+  ],
+  [
+    "SI birim sisteminde güç birimi nedir?",
+    "Watt (W)",
+    [
+      "Newton (N)",
+      "Volt (V)",
+      "Ohm (Ω)"
+    ]
+  ],
+  [
+    "Ekran kartlarında (GPU) paralel hesaplama ve grafik işleme için bulunan çok sayıda çekirdek mimarisi neye odaklanır?",
+    "Paralel işlem / grafik işleme",
+    [
+      "Ses kaydı",
+      "Kağıt besleme",
+      "Optik yakınlaştırma"
+    ]
+  ],
+  [
+    "Japon animasyon sinemasının 'Spirited Away' (Ruhların Kaçışı) filminin yönetmeni kimdir?",
+    "Hayao Miyazaki",
+    [
+      "Makoto Shinkai",
+      "Akira Kurosawa",
+      "Satoshi Kon"
+    ]
+  ],
+  [
+    "Küçük Prens kitabının yazarı kimdir?",
+    "Antoine de Saint-Exupéry",
+    [
+      "Victor Hugo",
+      "Jules Verne",
+      "Albert Camus"
+    ]
+  ],
+  [
+    "Zürafaların boyunlarında kaç adet boyun omuru bulunur (insanlarla aynı sayıda)?",
+    "7",
+    [
+      "12",
+      "5",
+      "10"
+    ]
+  ],
+  [
+    "Bir web sitesinde kullanıcı arayüzü ile sunucu arasındaki istek-yanıt döngüsünde sunucunun isteği başarıyla işlediğini gösteren HTTP durum kodu hangisidir?",
+    "200",
+    [
+      "404",
+      "500",
+      "403"
+    ]
+  ],
+  [
+    "Termodinamiğin İkinci Yasası'na göre izole bir sistemde kendiliğinden gerçekleşen süreçlerde hangi büyüklük artma eğilimindedir?",
+    "Entropi",
+    [
+      "İç enerji",
+      "Kütle",
+      "Basınç"
+    ]
+  ],
+  [
+    "Bir dakikada kaç saniye vardır?",
+    "60",
+    [
+      "100",
+      "30",
+      "45"
+    ]
+  ],
+  [
+    "Bir bilgisayarın güç tuşuna basıldığında ilk çalışan ve donanım bileşenlerini başlatıp işletim sistemini yükleyen düşük seviyeli yazılım hangisidir?",
+    "BIOS / UEFI",
+    [
+      "Tarayıcı",
+      "Derleyici",
+      "Veritabanı"
+    ]
+  ],
+  [
+    "SQL dilinde bir tablodan veri okumak için en temel komut hangisidir?",
+    "SELECT",
+    [
+      "DELETE",
+      "DROP",
+      "ALTER"
+    ]
+  ],
+  [
+    "Bir iletkenden geçen akımın, uçları arasındaki potansiyel farkla doğru ve dirençle ters orantılı olduğunu ifade eden yasa nedir?",
+    "Ohm yasası",
+    [
+      "Pascal ilkesi",
+      "Avogadro yasası",
+      "Huygens ilkesi"
+    ]
+  ],
+  [
+    "Yıl içinde 30 gün çeken aylardan biri hangisidir?",
+    "Nisan (veya Haziran, Eylül, Kasım)",
+    [
+      "Şubat",
+      "Ocak",
+      "Mart"
+    ]
+  ],
+  [
+    "5 farklı kitap bir rafa yan yana kaç farklı şekilde sıralanabilir?",
+    "120",
+    [
+      "25",
+      "60",
+      "24"
+    ]
+  ],
+  [
+    "İnsan gözünün görebileceği görünür ışığın dalga boyu aralığı yaklaşık kaç nanometre civarındadır?",
+    "Yaklaşık 380-750 nm",
+    [
+      "Yaklaşık 1-10 nm",
+      "Yaklaşık 10-100 m",
+      "Yaklaşık 0,1-1 mm"
+    ]
+  ],
+  [
+    "Altının periyodik tablodaki simgesi nedir?",
+    "Au",
+    [
+      "Ag",
+      "Fe",
+      "Pb"
+    ]
+  ],
+  [
+    "Bir uygulamayı ve tüm bağımlılıklarını izole bir ortamda taşınabilir biçimde çalıştırmaya yarayan teknoloji hangisidir?",
+    "Konteynerleştirme (ör. Docker)",
+    [
+      "Katı hal diski",
+      "Optik okuyucu",
+      "Yazıcı kuyruğu"
+    ]
+  ],
+  [
+    "Yansıyan radyo dalgalarıyla nesnelerin mesafesini ve yönünü tespit eden sistem hangisidir?",
+    "Radar",
+    [
+      "Sonar",
+      "Termometre",
+      "Anemometre"
+    ]
+  ],
+  [
+    "Güneş yanıklarında da rol oynayan ve görünür ışığın mor ucundan daha kısa dalga boylu ışınım hangisidir?",
+    "Morötesi (UV)",
+    [
+      "Kızılötesi",
+      "Mikrodalga",
+      "Radyo dalgası"
+    ]
+  ],
+  [
+    "Yazılım geliştirmede kodun yeni sürümünü oluşturma, test etme ve yayına alma adımlarını otomatikleştiren yaklaşıma ne denir?",
+    "CI/CD",
+    [
+      "BIOS",
+      "LAN",
+      "DPI"
+    ]
+  ],
+  [
+    "E-posta istemcilerinin sunucudaki iletileri birden fazla cihazda senkronize şekilde okumak için yaygın kullandığı protokol hangisidir?",
+    "IMAP",
+    [
+      "HTTP",
+      "FTP",
+      "DHCP"
+    ]
+  ],
+  [
+    "Gözleri kafasının yanlarında değil de öne doğru konumlanmış olan ve derinlik algısı yüksek avcı kuş grubu hangisidir?",
+    "Baykuşlar",
+    [
+      "Güvercinler",
+      "Sığırcıklar",
+      "Martılar"
+    ]
+  ],
+  [
+    "İnsanlarda süt dişleri tamamlandığında genellikle kaç adet süt dişi bulunur?",
+    "20",
+    [
+      "32",
+      "28",
+      "24"
+    ]
+  ],
+  [
+    "İnsan gözünde ışığa duyarlı reseptörlerin bulunduğu tabaka hangisidir?",
+    "Ağ tabaka (Retina)",
+    [
+      "Kornea",
+      "İris",
+      "Göz bebeği"
+    ]
+  ],
+  [
+    "Bir düzgün altıgenin bir iç açısının ölçüsü kaç derecedir?",
+    "120°",
+    [
+      "108°",
+      "135°",
+      "144°"
+    ]
+  ],
+  [
+    "Dünyadaki en büyük yağmur ormanı havzası hangisidir?",
+    "Amazon Havzası",
+    [
+      "Sahra Çölü",
+      "Sibirya Stebi",
+      "Gobi Çölü"
+    ]
+  ],
+  [
+    "Güneş sistemindeki en büyük uydu olan Ganymede hangi gezegenin uydusudur?",
+    "Jüpiter",
+    [
+      "Satürn",
+      "Uranüs",
+      "Neptün"
+    ]
+  ],
+  [
+    "1514 yılında Yavuz Sultan Selim ile Safevî hükümdarı Şah İsmail arasında yapılan savaş hangisidir?",
+    "Çaldıran Savaşı",
+    [
+      "Mercidabık Savaşı",
+      "Ridaniye Savaşı",
+      "Mohaç Savaşı"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'K' simgesiyle gösterilen element hangisidir?",
+    "Potasyum",
+    [
+      "Kripton",
+      "Kalay",
+      "Kalsiyum"
+    ]
+  ],
+  [
+    "Web uygulamalarında oturum kimliği veya küçük kullanıcı verilerini tarayıcıda saklamak için kullanılan yapı nedir?",
+    "Cookie (Çerez)",
+    [
+      "Kernel",
+      "BIOS",
+      "RAID"
+    ]
+  ],
+  [
+    "Makedonya kralı II. Philip'in oğlu olan ve büyük bir imparatorluk kurarak Asya seferine çıkan komutan kimdir?",
+    "Büyük İskender",
+    [
+      "Jül Sezar",
+      "Augustus",
+      "Trajan"
+    ]
+  ],
+  [
+    "SI birim sisteminde kuvvet birimi nedir?",
+    "Newton (N)",
+    [
+      "Joule (J)",
+      "Watt (W)",
+      "Pascal (Pa)"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'O' simgesiyle gösterilen element hangisidir?",
+    "Oksijen",
+    [
+      "Osmiyum",
+      "Altın",
+      "Oganesson"
+    ]
+  ],
+  [
+    "Anakart üzerinde işlemci, bellek ve genişleme kartlarının birbirine bağlanmasını sağlayan temel devre kartı hangisidir?",
+    "Anakart (Motherboard)",
+    [
+      "Tarayıcı",
+      "Projeksiyon",
+      "Kasa fanı"
+    ]
+  ],
+  [
+    "İnsanlarda görme duyusu ve epitel dokuların korunmasında rol oynayan vitamin hangisidir?",
+    "A vitamini",
+    [
+      "D vitamini",
+      "K vitamini",
+      "B12 vitamini"
+    ]
+  ],
+  [
+    "İskandinav mitolojisinde şimşek ve gök gürültüsüyle anılan çekiçli figür kimdir?",
+    "Thor",
+    [
+      "Odin",
+      "Loki",
+      "Balder"
+    ]
+  ],
+  [
+    "Yıldızlı Gece tablosu kime aittir?",
+    "Vincent van Gogh",
+    [
+      "Claude Monet",
+      "Salvador Dalí",
+      "Rembrandt"
+    ]
+  ],
+  [
+    "Güneş sisteminin dışına doğru yol alan ve yıldızlararası uzaya ulaşan sonda hangisidir?",
+    "Voyager 1",
+    [
+      "Sputnik 1",
+      "Cassini",
+      "Juno"
+    ]
+  ],
+  [
+    "Yüzmede sırtüstü stilinde yarışmacılar havuza hangi pozisyonda başlar?",
+    "Suya dönük ve sırtı yukarıda olacak şekilde (veya duvardan itişle)",
+    [
+      "Ayakta atlayarak",
+      "Yüzüstü süzülerek",
+      "Kıyıda oturarak"
+    ]
+  ],
+  [
+    "VPN (Virtual Private Network) temel olarak ne sağlar?",
+    "Genel ağ üzerinden şifreli ve güvenli sanal tünel bağlantısı",
+    [
+      "Ekran parlaklığını artırma",
+      "Sabit diski biçimlendirme",
+      "Klavye düzenini değiştirme"
+    ]
+  ],
+  [
+    "Yıl içinde 31 gün çeken aylardan biri hangisidir?",
+    "Ocak (veya Mart, Mayıs, Temmuz, Ağustos, Ekim, Aralık)",
+    [
+      "Nisan",
+      "Haziran",
+      "Eylül"
+    ]
+  ],
+  [
+    "Bitkilerin güneş ışığı, su ve karbondioksit kullanarak besin ve oksijen ürettiği temel biyokimyasal süreç hangisidir?",
+    "Fotosentez",
+    [
+      "Hücresel solunum",
+      "Mayoz bölünme",
+      "Difüzyon"
+    ]
+  ],
+  [
+    "1961 yılında Doğu ve Batı Berlin arasında inşa edilen ve 1989'da yıkılan sembolik yapı hangisidir?",
+    "Berlin Duvarı",
+    [
+      "Hadrian Duvarı",
+      "Çin Seddi",
+      "Maginot Hattı"
+    ]
+  ],
+  [
+    "1243 yılında Anadolu Selçuklu Devleti'nin Moğollara yenilmesiyle Anadolu'da siyasi birliğin zayıflamasına yol açan savaş hangisidir?",
+    "Kösedağ Savaşı",
+    [
+      "Malazgirt Savaşı",
+      "Miryokefalon Savaşı",
+      "Ankara Savaşı"
+    ]
+  ],
+  [
+    "1538 yılında Barbaros Hayreddin Paşa komutasındaki Osmanlı donanmasının Haçlı donanmasını yendiği deniz savaşı hangisidir?",
+    "Preveze Deniz Savaşı",
+    [
+      "İnebahtı Deniz Savaşı",
+      "Çeşme Baskını",
+      "Navarin Baskını"
+    ]
+  ],
+  [
+    "Suyun kimyasal formülü nedir?",
+    "H2O",
+    [
+      "CO2",
+      "NaCl",
+      "O2"
+    ]
+  ],
+  [
+    "İlişkisel veritabanlarında iki tablo arasında bağlantı kurmak için kullanılan anahtar türü hangisidir?",
+    "Foreign Key (Yabancı anahtar)",
+    [
+      "Temp Key",
+      "Boot Key",
+      "Hash Key"
+    ]
+  ],
+  [
+    "Ahtapotların kanında oksijen taşımada demir (hemoglobin) yerine hangi metal içeren hemosiyanin pigmenti bulunur?",
+    "Bakır",
+    [
+      "Magnezyum",
+      "Çinko",
+      "Kalsiyum"
+    ]
+  ],
+  [
+    "Biyolojide mRNA molekülündeki üç nükleotitlik dizilimin (kodon) hangi amino aside karşılık geldiğini gösteren tabloya ne ad verilir?",
+    "Genetik kod",
+    [
+      "Karyotip",
+      "Operon",
+      "Plazmid"
+    ]
+  ],
+  [
+    "Algoritmalarda en kötü durumda bile O(n log n) zaman karmaşıklığını garanti eden ve yerinde (in-place) çalışabilen sıralama algoritması hangisidir?",
+    "Heap Sort (Yığın sıralaması)",
+    [
+      "Bubble Sort",
+      "Selection Sort",
+      "Insertion Sort"
+    ]
+  ],
+  [
+    "Film yapımında sahnelerin çekimden sonraki kurgu, ses tasarımı ve renk düzenleme aşamasına ne ad verilir?",
+    "Post-prodüksiyon",
+    [
+      "Senaryo taslağı",
+      "Mekan keşfi",
+      "Casting"
+    ]
+  ],
+  [
+    "Mezopotamya'da bilinen en eski çivi yazısı sistemini geliştiren ve zigguratlarıyla tanınan uygarlık hangisidir?",
+    "Sümerler",
+    [
+      "Hititler",
+      "Urartular",
+      "Lidyalılar"
+    ]
+  ],
+  [
+    "Bilgisayarlarda kalıcı veri depolama amacıyla kullanılan ve mekanik hareketli parça içermeyen sürücü türü hangisidir?",
+    "SSD (Solid State Drive)",
+    [
+      "HDD",
+      "RAM",
+      "Önbellek"
+    ]
+  ],
+  [
+    "Dünyanın en uzun nehri hangisidir?",
+    "Nil Nehri",
+    [
+      "Amazon",
+      "Fırat",
+      "Kızılırmak"
+    ]
+  ],
+  [
+    "Kablosuz ağlarda aynı SSID altında kapsama alanını genişletmeye veya cihazları bağlamaya yarayan nokta nedir?",
+    "Access Point (Erişim noktası)",
+    [
+      "Optik sürücü",
+      "Termal macun",
+      "Güç kablosu"
+    ]
+  ],
+  [
+    "Biline bile 'bilmezlikten gelme' şeklinde kurgulanan söz sanatına ne ad verilir?",
+    "Tecahül-i arif",
+    [
+      "Teşhis",
+      "İntak",
+      "Teşbih"
+    ]
+  ],
+  [
+    "Osmanlı tarihinde ilk kez toprak kayıplarının yaşandığı ve 1699 yılında imzalanan antlaşma hangisidir?",
+    "Karlofça Antlaşması",
+    [
+      "Belgrad Antlaşması",
+      "Yaş Antlaşması",
+      "Bükreş Antlaşması"
+    ]
+  ],
+  [
+    "Bir zar atıldığında üst yüze gelen sayının 4'ten büyük olma olasılığı kaçtır?",
+    "1/3",
+    [
+      "1/6",
+      "1/2",
+      "2/3"
+    ]
+  ],
+  [
+    "Bilgisayar ağlarında farklı ağları birbirine bağlayan ve paketleri hedef ağa yönlendiren cihaz hangisidir?",
+    "Router (Yönlendirici)",
+    [
+      "Kulaklık",
+      "Webcam",
+      "Tarayıcı"
+    ]
+  ],
+  [
+    "Afrika kıtasının kuzeyinde yer alan dünyanın en büyük sıcak çöllerinden biri hangisidir?",
+    "Sahra Çölü",
+    [
+      "Atakama Çölü",
+      "Kalahari Çölü",
+      "Mojave Çölü"
+    ]
+  ],
+  [
+    "Doğrudan donanım bileşeninin içine gömülü olarak bulunan ve cihazın temel işleyişini kontrol eden yazılıma ne denir?",
+    "Firmware",
+    [
+      "Uygulama",
+      "Makro",
+      "Şablon"
+    ]
+  ],
+  [
+    "Bir yüzeye etki eden dik kuvvetin yüzey alanına bölünmesiyle elde edilen büyüklük hangisidir?",
+    "Basınç",
+    [
+      "Kütle",
+      "İvme",
+      "Enerji"
+    ]
+  ],
+  [
+    "3 Mart 1924 tarihinde kabul edilen ve eğitimde birliği sağlamayı hedefleyen temel kanun hangisidir?",
+    "Tevhid-i Tedrisat Kanunu",
+    [
+      "Hıfzıssıhha Kanunu",
+      "Kabotaj Kanunu",
+      "Takrir-i Sükun Kanunu"
+    ]
+  ],
+  [
+    "Bankacılıkta uluslararası hesap tanımlama numarası hangisidir?",
+    "IBAN",
+    [
+      "ISBN",
+      "HTML",
+      "PDF"
+    ]
+  ],
+  [
+    "Bir sistemde tek bir bileşenin arızalanmasının tüm sistemi çökertmesini önlemek için kritik parçaların yedekli kurulması yaklaşımı nedir?",
+    "Yedeklilik (Redundancy / High Availability)",
+    [
+      "Tek noktaya bağımlılık",
+      "Veri silme",
+      "Önbellek kapatma"
+    ]
+  ],
+  [
+    "Kullanıcı girdilerinin doğrudan veritabanı sorgusuna birleştirilmesiyle ortaya çıkan güvenlik açığı türü hangisidir?",
+    "SQL Injection",
+    [
+      "Cache Hit",
+      "Hotspot",
+      "Bluetooth"
+    ]
+  ],
+  [
+    "Hücrelerin oksidatif strese karşı korunmasında antioksidan rolüyle bilinen vitaminlerden biri hangisidir?",
+    "C vitamini (veya E vitamini)",
+    [
+      "B1 vitamini",
+      "D3 vitamini",
+      "K2 vitamini"
+    ]
+  ],
+  [
+    "Antik Roma'da cumhuriyetten imparatorluğa geçiş sürecinde öne çıkan ve 'Rubicon'u geçmek' deyimiyle anılan komutan kimdir?",
+    "Jül Sezar",
+    [
+      "Perikles",
+      "Leonidas",
+      "Saladin"
+    ]
+  ],
+  [
+    "Denizatı türlerinde yavrularını kuluçka kesesinde taşıyan ebeveyn hangisidir?",
+    "Erkek denizatı",
+    [
+      "Dişi denizatı",
+      "İkisi dönüşümlü",
+      "Yavrular serbest bırakılır"
+    ]
+  ],
+  [
+    "Uluslararası hukukta bir antlaşmanın taraflarının iyi niyetle (bona fide) yükümlülüklerini yerine getirmesi gerektiğini ifade eden ilke hangisidir?",
+    "Pacta sunt servanda",
+    [
+      "Nulla poena sine lege",
+      "Habeas corpus",
+      "Res judicata"
+    ]
+  ],
+  [
+    "Büyük Okyanus ile Atlas Okyanusu'nu birbirine bağlayan ve gemilerin Güney Amerika'nın güney ucunu dolaşmasını azaltan yapay su yolu hangisidir?",
+    "Panama Kanalı",
+    [
+      "Süveyş Kanalı",
+      "Kiel Kanalı",
+      "Korint Kanalı"
+    ]
+  ],
+  [
+    "Ağ katmanlarında (OSI modeli) 'IP adresleme ve paket yönlendirme' hangi katmanın temel sorumluluğudur?",
+    "Ağ katmanı (Layer 3 / Network)",
+    [
+      "Fiziksel katman (Layer 1)",
+      "Veri bağı katmanı (Layer 2)",
+      "Oturum katmanı (Layer 5)"
+    ]
+  ],
+  [
+    "Birinci Dünya Savaşı sonrasında Almanya ile İtilaf Devletleri arasında imzalanan ve ağır şartlar içeren antlaşma hangisidir?",
+    "Versay Antlaşması",
+    [
+      "Yalta Konferansı",
+      "Potsdam Konferansı",
+      "Trianon Antlaşması"
+    ]
+  ],
+  [
+    "Sıralı bir dizide ortadaki elemanla karşılaştırarak arama alanını her adımda yarıya indiren algoritma hangisidir?",
+    "İkili arama (Binary search)",
+    [
+      "Doğrusal arama",
+      "Kabarcık sıralama",
+      "Rastgele tarama"
+    ]
+  ],
+  [
+    "Uluslararası Uzay İstasyonu (ISS) Dünya yüzeyinden yaklaşık kaç kilometre yükseklikte dolanır?",
+    "Yaklaşık 400 km",
+    [
+      "Yaklaşık 36.000 km",
+      "Yaklaşık 10 km",
+      "Yaklaşık 384.000 km"
+    ]
+  ],
+  [
+    "Sıvıya batırılan bir cisme etki eden kaldırma kuvvetinin, cismin batırdığı sıvının ağırlığına eşit olduğunu belirten ilke nedir?",
+    "Arşimet ilkesi",
+    [
+      "Pascal ilkesi",
+      "Ohm yasası",
+      "Newton yasası"
+    ]
+  ],
+  [
+    "Dünya genelinde kitaplara verilen 10 veya 13 haneli tanımlayıcı numara hangisidir?",
+    "ISBN",
+    [
+      "IBAN",
+      "IMEI",
+      "IP"
+    ]
+  ],
+  [
+    "1040 Dandanakan Savaşı sonrasında kurulan ve Anadolu'nun Türkleşmesinde belirleyici rol oynayan devlet hangisidir?",
+    "Büyük Selçuklu Devleti",
+    [
+      "Karahanlılar",
+      "Gazneliler",
+      "Harzemşahlar"
+    ]
+  ],
+  [
+    "Donanım bileşenlerinin aşırı ısınmasını önlemek için ısıyı dağıtıp uzaklaştırmaya yarayan temel bileşenler hangileridir?",
+    "Soğutucu blok (heatsink) ve fan",
+    [
+      "Ses kartı ve mikrofon",
+      "Kart okuyucu ve pil",
+      "Kamera ve sensör"
+    ]
+  ],
+  [
+    "Başkenti Sardes olan ve tarihte ilk standart sikkelerden (elektron) bazılarını bastığı kabul edilen Anadolu uygarlığı hangisidir?",
+    "Lidyalılar",
+    [
+      "Sümerler",
+      "Urartular",
+      "Asurlular"
+    ]
+  ],
+  [
+    "Periyodik tabloda 'Ca' simgesiyle gösterilen element hangisidir?",
+    "Kalsiyum",
+    [
+      "Karbon",
+      "Kadmiyum",
+      "Kaliforniyum"
+    ]
+  ],
+  [
+    "Ay'ın Dünya ile Güneş arasına girmesiyle oluşan gök olayı hangisidir?",
+    "Güneş tutulması",
+    [
+      "Ay tutulması",
+      "Ekinoks",
+      "Gelgit"
+    ]
+  ],
+  [
+    "1648 tarihli Westphalia Antlaşması modern uluslararası ilişkilerde hangi temel kavramın gelişimiyle sıkça anılır?",
+    "Devlet egemenliği ve ulus-devlet sistemi",
+    [
+      "Sömürgeciliğin sona ermesi",
+      "Uzay hukuku",
+      "Altın standardının kalkması"
+    ]
+  ],
+  [
+    "Olası donanım arızası, fidye yazılımı veya veri kaybına karşı verilerin farklı bir ortamda kopyasının tutulması işlemine ne ad verilir?",
+    "Yedekleme (Backup)",
+    [
+      "Derleme",
+      "Hizalama",
+      "Kısayol oluşturma"
+    ]
+  ],
+  [
+    "Asimetrik şifrelemede RSA algoritmasının güvenliği temel olarak hangi matematiksel problemin zorluğuna dayanır?",
+    "Büyük tam sayıların asal çarpanlarına ayrılması",
+    [
+      "Karesel artık bulma",
+      "Matris determinantı hesaplama",
+      "Sıralı arama yapma"
+    ]
+  ],
+  [
+    "Suç ve Ceza romanının yazarı kimdir?",
+    "Fyodor Dostoyevski",
+    [
+      "Lev Tolstoy",
+      "Anton Çehov",
+      "Nikolay Gogol"
+    ]
+  ],
+  [
+    "Japonya'nın en yüksek dağı ve simge volkanlarından biri hangisidir?",
+    "Fuji Dağı",
+    [
+      "Everest Dağı",
+      "Kilimanjaro Dağı",
+      "Elbruz Dağı"
+    ]
+  ],
+  [
+    "Birinci Dünya Savaşı'nın ardından uluslararası barışı korumak amacıyla kurulan ancak İkinci Dünya Savaşı'nı önleyemeyen örgüt hangisidir?",
+    "Milletler Cemiyeti",
+    [
+      "Birleşmiş Milletler",
+      "Avrupa Konseyi",
+      "NATO"
+    ]
+  ],
+  [
+    "Afrika kıtasının en yüksek dağı olarak bilinen volkanik dağ hangisidir?",
+    "Kilimanjaro",
+    [
+      "Ağrı Dağı",
+      "Mont Blanc",
+      "Aconcagua"
+    ]
+  ],
+  [
+    "Bir haftada kaç gün vardır?",
+    "7",
+    [
+      "5",
+      "6",
+      "10"
+    ]
+  ],
+  [
+    "Python'da bir listenin sonuna yeni eleman eklemek için hangi metot kullanılır?",
+    "append()",
+    [
+      "pop()",
+      "clear()",
+      "sort()"
+    ]
+  ],
+  [
+    "1945 yılında savaş sonrası uluslararası güvenliği ve iş birliğini sağlamak amacıyla kurulan küresel örgüt hangisidir?",
+    "Birleşmiş Milletler",
+    [
+      "Varşova Paktı",
+      "Milletler Cemiyeti",
+      "OECD"
+    ]
+  ],
+  [
+    "Bir algoritmanın girdi boyutu büyüdükçe çalışma süresi veya bellek kullanımının nasıl arttığını ifade eden notasyon hangisidir?",
+    "Big-O notasyonu",
+    [
+      "RGB kodu",
+      "HEX renk kodu",
+      "ASCII tablosu"
+    ]
+  ],
+  [
+    "Kablolu yerel ağlarda (Ethernet) yaygın kullanılan ağ standart ailesi hangisidir?",
+    "IEEE 802.3",
+    [
+      "IEEE 802.11",
+      "Bluetooth",
+      "Zigbee"
+    ]
+  ],
+  [
+    "Sunucuda beklenmeyen bir iç hata oluştuğunu gösteren HTTP durum kodu hangisidir?",
+    "500",
+    [
+      "200",
+      "301",
+      "404"
+    ]
+  ]
+]
