@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kültür Kartları</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+    .kart {
+      width: 100%;
+      max-width: 540px;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    }
+    .ust-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .can-rozet {
+      font-weight: bold;
+      color: #b91c1c;
+      background: #fee2e2;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .soru {
+      font-size: 20px;
+      font-weight: bold;
+      color: #111827;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+    .secenekler {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    button.secenek {
+      text-align: left;
+      padding: 12px 14px;
+      font-size: 15px;
+      background: #f9fafb;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button.secenek:hover:not(:disabled) {
+      background: #eef2ff;
+      border-color: #6366f1;
+    }
+    button.secenek:disabled {
+      opacity: 0.7;
+      cursor: default;
+    }
+    .mesaj {
+      margin-top: 16px;
+      font-size: 14px;
+      font-weight: bold;
+      min-height: 20px;
+    }
+    .yeniden-btn {
+      margin-top: 14px;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: #fff;
+      font-size: 14px;
+      cursor: pointer;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="kart">
+    <div class="ust-bar">
+      <span id="kart-no">Kart #{{ (soru.index + 1) if soru else 1 }}</span>
+      <span id="can-hakki" class="can-rozet">Can: {{ kalan_hak }}</span>
+      <span id="puan-alani">Puan: {{ puan }}</span>
+    </div>
+
+    <div id="soru-metni" class="soru">
+      {{ soru.soru if soru else "Oyun hazır." }}
+    </div>
+
+    <div id="secenekler" class="secenekler">
+      {% if soru %}
+        {% for sec in soru.secenekler %}
+          <button type="button" class="secenek" onclick="cevapGonder(this.textContent)">{{ sec }}</button>
+        {% endfor %}
+      {% endif %}
+    </div>
+
+    <div id="mesaj" class="mesaj"></div>
+    <button id="yeniden-btn" type="button" class="yeniden-btn" onclick="oyunuYenidenBaslat()">Yeniden Başlat</button>
+  </div>
+
+  <script>
+    function ekraniGuncelle(data) {
+      if (typeof data.kalan_hak !== "undefined") {
+        document.getElementById("can-hakki").textContent = "Can: " + data.kalan_hak;
+      }
+      if (typeof data.puan !== "undefined") {
+        document.getElementById("puan-alani").textContent = "Puan: " + data.puan;
+      }
+      if (data.mesaj) {
+        const mesajEl = document.getElementById("mesaj");
+        mesajEl.textContent = data.mesaj;
+        mesajEl.style.color = data.dogru ? "#15803d" : "#b91c1c";
+      }
+
+      const seceneklerEl = document.getElementById("secenekler");
+      const yenidenBtn = document.getElementById("yeniden-btn");
+
+      if (data.elendi || data.oyun_bitti || !data.soru) {
+        seceneklerEl.innerHTML = "";
+        document.getElementById("soru-metni").textContent = data.mesaj || "Oyun bitti!";
+        yenidenBtn.style.display = "inline-block";
+        return;
+      }
+
+      yenidenBtn.style.display = "none";
+      document.getElementById("kart-no").textContent = "Kart #" + (data.soru.index + 1);
+      document.getElementById("soru-metni").textContent = data.soru.soru;
+      seceneklerEl.innerHTML = "";
+
+      (data.soru.secenekler || []).forEach((sec) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "secenek";
+        btn.textContent = sec;
+        btn.onclick = () => cevapGonder(sec);
+        seceneklerEl.appendChild(btn);
+      });
+    }
+
+    async function cevapGonder(cevap) {
+      document.querySelectorAll("button.secenek").forEach((b) => (b.disabled = true));
+      const res = await fetch("/cevapla", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ cevap })
+      });
+      const data = await res.json();
+      ekraniGuncelle(data);
+    }
+
+    async function oyunuYenidenBaslat() {
+      document.getElementById("mesaj").textContent = "";
+      const res = await fetch("/yeniden-baslat", { method: "POST" });
+      const data = await res.json();
+      ekraniGuncelle(data);
+    }
+  </script>
+</body>
+</html>
